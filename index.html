@@ -494,10 +494,23 @@ footer{padding:70px 0 40px;overflow:hidden;border-top:1px solid var(--ln)}
   .ft-top>div:first-child{grid-column:1/-1}
   .ft-col a{font-size:12px}
 }
+/* ===== capa de vida: textura, luces e iconos con volumen ===== */
+body:after{content:"";position:fixed;inset:-50%;z-index:9999;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+.orb{position:fixed;width:360px;height:360px;border-radius:50%;filter:blur(80px);opacity:.22;z-index:-1;pointer-events:none;background:radial-gradient(circle,#E6454D,transparent 70%);animation:orbf 16s ease-in-out infinite}
+.orb.a{left:-160px;top:12%}.orb.b{right:-150px;top:58%;width:280px;height:280px;background:radial-gradient(circle,#A13036,transparent 70%);animation-duration:20s;animation-direction:reverse}
+@keyframes orbf{50%{transform:translate(50px,-60px) scale(1.12)}}
+html[data-theme="light"] .orb{opacity:.12}
+html[data-theme="light"] body:after{opacity:.04}
+.i3d{background:linear-gradient(145deg,#ff6b72 0%,#E6454D 42%,#A13036 100%)!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),inset 0 -3px 6px rgba(0,0,0,.35),0 10px 22px -8px rgba(230,69,77,.75)!important;position:relative;overflow:hidden;border:0!important}
+.i3d:before{content:"";position:absolute;inset:0 0 52% 0;background:linear-gradient(180deg,rgba(255,255,255,.3),transparent);border-radius:inherit;pointer-events:none}
+.i3d svg{stroke:#fff!important;position:relative;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+@media (prefers-reduced-motion:reduce){body:after,.orb{animation:none}}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
+<div class="orb a" aria-hidden="true"></div><div class="orb b" aria-hidden="true"></div>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="hd" id="hd">
@@ -725,7 +738,7 @@ footer{padding:70px 0 40px;overflow:hidden;border-top:1px solid var(--ln)}
     <div class="plans sw">
       <article class="pc rv" id="plan-base" data-plan-card data-plan-key="base" data-plan-name="ELESFIT Base" data-price-ars="$20.000" data-price-usd="USD 25" data-mp-url="https://mpago.la/1ynkFtq">
         <span class="bgn" aria-hidden="true">01</span>
-        <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <span class="ic i3d"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
         <h3>Base</h3><p class="for">Para vos si ya sabés entrenar y querés un plan a medida.</p>
         <div class="price"><b data-plan-price>$20.000</b><span data-plan-period>ARS / mes</span></div>
         <ul><li>Rutina personalizada para casa o gimnasio</li><li>App con ejercicios, series, repeticiones y descansos</li></ul>
@@ -736,7 +749,7 @@ footer{padding:70px 0 40px;overflow:hidden;border-top:1px solid var(--ln)}
       <article class="pc ft rv" id="plan-pro" data-plan-card data-plan-key="pro" data-plan-name="ELESFIT Pro" data-price-ars="$40.000" data-price-usd="USD 45" data-mp-url="https://mpago.la/1rNzmjq">
         <span class="badge">Más elegido</span>
         <span class="bgn" aria-hidden="true">02</span>
-        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+        <span class="ic i3d"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
         <h3>Pro</h3><p class="for">Para vos si querés que alguien siga tu progreso y ajuste el plan.</p>
         <div class="price"><b data-plan-price>$40.000</b><span data-plan-period>ARS / mes</span><span class="pd" data-plan-perday data-perday-ars="Menos de $1.400 por día" data-perday-usd="Menos de USD 1,50 por día">Menos de $1.400 por día</span></div>
         <ul><li class="plus">Todo lo de Base, más</li><li>Soporte directo por WhatsApp</li><li>Ajustes mensuales, control y progresión de cargas</li></ul>
@@ -746,7 +759,7 @@ footer{padding:70px 0 40px;overflow:hidden;border-top:1px solid var(--ln)}
       </article>
       <article class="pc rv" id="plan-elite" data-plan-card data-plan-key="elite" data-plan-name="ELESFIT Élite" data-price-ars="$75.000" data-price-usd="USD 80" data-mp-url="https://mpago.la/1Wg2TU6">
         <span class="bgn" aria-hidden="true">03</span>
-        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg></span>
+        <span class="ic i3d"><svg viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg></span>
         <h3>Élite</h3><p class="for">Para vos si querés corrección técnica y guía alimentaria.</p>
         <div class="price"><b data-plan-price>$75.000</b><span data-plan-period>ARS / mes</span></div>
         <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible</li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
