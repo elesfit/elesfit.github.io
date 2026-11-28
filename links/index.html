@@ -111,6 +111,17 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
 .ls>*:nth-child(2){animation-delay:.06s}.ls>*:nth-child(3){animation-delay:.12s}.ls>*:nth-child(4){animation-delay:.18s}.ls>*:nth-child(5){animation-delay:.24s}.ls>*:nth-child(6){animation-delay:.3s}.ls>*:nth-child(7){animation-delay:.36s}
 @keyframes up{from{opacity:0;transform:translateY(16px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* ===== dorado: premios, logros y lo premium ===== */
+:root{--gold:#D4AF37;--goldg:linear-gradient(135deg,#fff3b8 0%,#f2d16b 22%,#D4AF37 50%,#9c7a1c 78%,#e8c766 100%)}
+.gold-t{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(220%) skewX(-20deg)}}
+.shine{position:relative;overflow:hidden}
+.shine:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3.6s ease-in-out infinite;pointer-events:none}
+
+.tags span i{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ok{background:var(--goldg)!important}.ok svg{stroke:#1a1405!important}
+.lk .bd{background:var(--goldg)!important;color:#1a1405!important}
 </style>
 </head>
 <body>
@@ -128,7 +139,7 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
 
   <nav class="ls" aria-label="Links">
     <a class="lk hot" href="/Reto90/" id="reto">
-      <span class="bd" id="reto-bd">Nuevo</span>
+      <span class="bd shine" id="reto-bd">Nuevo</span>
       <img class="cut" src="/assets/leandro-recorte.webp" alt="" loading="lazy">
       <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
       <span class="tx"><b>Reto ELESFIT 90</b><small id="reto-sub">90 días con un plan claro · desde $30.000</small><span class="cd" id="cd" aria-label="Cuenta regresiva"></span></span>
