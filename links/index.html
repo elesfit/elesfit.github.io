@@ -131,6 +131,9 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
 .fpics img{width:44px;height:54px;object-fit:cover;border-radius:10px;border:2px solid var(--card);box-shadow:0 6px 14px rgba(0,0,0,.5)}
 .fpics img+img{margin-left:-18px;transform:rotate(6deg)}
 .fpics img:first-child{transform:rotate(-6deg)}
+
+/* marquesinas siempre en movimiento */
+@media (prefers-reduced-motion:reduce){.mq div{animation:mq 30s linear infinite!important}}
 </style>
 </head>
 <body>
@@ -170,9 +173,9 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <div class="row2">
-      <a class="lk" id="rec" href="#" target="_blank" rel="noopener">
+      <a class="lk" id="rec" href="/recetario/">
         <span class="ic ic3d"><img src="/assets/v/ic/recetario.webp" alt="" width="256" height="256"></span>
-        <span class="tx"><b>Recetario</b><small>32 recetas fit</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt=""><img src="/assets/v/food/r09.webp" alt=""></span>
+        <span class="tx"><b>Recetario</b><small>32 recetas · $8.500</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt=""><img src="/assets/v/food/r09.webp" alt=""></span>
         <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <a class="lk" href="/#resultados">
@@ -202,7 +205,7 @@ const WA="5491169128457", wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t
 document.getElementById("wa").href=wa("Hola Leandro, te escribo desde Instagram");
 /* Cuando tengas el link de pago del recetario, pegalo acá: */
 const RECETARIO = "";
-document.getElementById("rec").href = RECETARIO || wa("Hola Leandro, quiero el recetario ELESFIT");
+document.getElementById("rec").href = "/recetario/";
 const inicio=new Date("2027-01-04T00:00:00-03:00"), cierre=new Date("2027-01-03T00:00:00-03:00"), cd=document.getElementById("cd");
 function tick(){let d=inicio-Date.now();if(Date.now()>=cierre){cd.remove();document.getElementById("reto-sub").textContent="Primer grupo en marcha · anotate para el próximo";document.getElementById("reto-bd").textContent="Próximo grupo";return}
 const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);cd.innerHTML=`<span>${D}<i>días</i></span><span>${H}<i>h</i></span><span>${M}<i>min</i></span>`;}

@@ -541,6 +541,9 @@ html[data-theme="light"] .vbg{display:none}
 .sbg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;opacity:.12;-webkit-mask:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
 html[data-theme="light"] .sbg{opacity:.06}
 @media (max-width:760px){.gci{width:52px;height:52px}.statbar .sb .sbi{width:38px;height:38px;flex-basis:38px}}
+
+/* marquesinas siempre en movimiento */
+@media (prefers-reduced-motion:reduce){.mq .tr{animation:mq 34s linear infinite!important}}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
