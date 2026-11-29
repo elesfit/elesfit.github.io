@@ -115,8 +115,8 @@ footer a{color:var(--r)}
         <li><img src="/assets/v/ic/carrito.webp" alt="">Despensa básica y medidas con la mano</li>
         <li><img src="/assets/v/ic/celular.webp" alt="">PDF para leer en el celular</li>
       </ul>
-      <a class="btn js-buy" href="#" target="_blank" rel="noopener">Comprar con Mercado Pago <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-      <p class="note">Después de pagar, mandame el comprobante por WhatsApp y te envío el PDF en el momento.</p>
+      <a class="btn js-buy" href="#" target="_blank" rel="noopener">Comprar ahora <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <p class="note">Pago seguro con Hotmart. Apenas se acredita, el PDF te llega automáticamente a tu correo.</p>
     </div>
   </div>
 </section>
@@ -150,13 +150,13 @@ footer a{color:var(--r)}
   <div class="wrap">
     <div class="sh"><h2>Cómo <em>lo recibís</em></h2></div>
     <ol class="how">
-      <li><b>Pagás</b><span>Con Mercado Pago: tarjeta, débito, dinero en cuenta o efectivo.</span></li>
-      <li><b>Me avisás</b><span>Mandame el comprobante por WhatsApp.</span></li>
-      <li><b>Te llega el PDF</b><span>Te lo envío por WhatsApp y lo guardás en tu celular.</span></li>
+      <li><b>Pagás</b><span>Con tarjeta, débito o efectivo, en una página de pago segura.</span></li>
+      <li><b>Revisás tu mail</b><span>Te llega el acceso al instante, sin esperar a nadie.</span></li>
+      <li><b>Descargás el PDF</b><span>Lo guardás en tu celular y lo tenés siempre a mano.</span></li>
     </ol>
     <div style="display:grid;gap:10px;max-width:420px;margin:26px auto 0">
       <a class="btn js-buy" href="#" target="_blank" rel="noopener">Comprar por $8.500</a>
-      <a class="btn gh js-wa" href="#" target="_blank" rel="noopener">Ya pagué · enviar comprobante</a>
+      <a class="btn gh js-wa" href="#" target="_blank" rel="noopener">¿Dudas? Escribime por WhatsApp</a>
     </div>
     <p class="disc">Este recetario es una orientación general y no reemplaza el plan de un nutricionista. Si tenés alguna condición de salud, alergias o intolerancias, consultá con un profesional.</p>
   </div>
@@ -168,12 +168,12 @@ footer a{color:var(--r)}
 
 <script>
 /* ====== CONFIGURACIÓN ====== */
-const LINK_PAGO = "https://mpago.la/2L1H1Dp";   // pegá acá el link de Mercado Pago, ej: "https://mpago.la/XXXX"
+const LINK_PAGO = "https://pay.hotmart.com/M108715254N?off=kp3ffw8r";   // link de pago de Hotmart
 const WA = "5491169128457";
 /* =========================== */
 const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 document.querySelectorAll(".js-buy").forEach(a => a.href = LINK_PAGO || wa("Hola Leandro, quiero comprar el Recetario ELESFIT ($8.500)"));
-document.querySelectorAll(".js-wa").forEach(a => a.href = wa("Hola Leandro, ya pagué el Recetario ELESFIT. Te mando el comprobante."));
+document.querySelectorAll(".js-wa").forEach(a => a.href = wa("Hola Leandro, tengo una consulta sobre el Recetario ELESFIT."));
 const codes = ["r01","r02","r04","r05","r06","r10","r11","r12","r13","r14","r15","r18","r19","r20","r21","r23","r25","r27","r28","r29","r31","r32"];
 const t = codes.map(c => `<img src="/assets/v/food/${c}.webp" alt="" loading="lazy">`).join("");
 document.getElementById("trk").innerHTML = t + t;
