@@ -122,6 +122,15 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
 .tags span i{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ok{background:var(--goldg)!important}.ok svg{stroke:#1a1405!important}
 .lk .bd{background:var(--goldg)!important;color:#1a1405!important}
+
+.lk .ic.ic3d{background:none!important;box-shadow:none!important;overflow:visible}
+.lk .ic.ic3d:before{display:none}
+.lk .ic.ic3d img{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.lk.hot .ic.ic3d{background:none!important}
+.fpics{position:absolute;right:8px;bottom:8px;display:flex;z-index:-1}
+.fpics img{width:44px;height:54px;object-fit:cover;border-radius:10px;border:2px solid var(--card);box-shadow:0 6px 14px rgba(0,0,0,.5)}
+.fpics img+img{margin-left:-18px;transform:rotate(6deg)}
+.fpics img:first-child{transform:rotate(-6deg)}
 </style>
 </head>
 <body>
@@ -141,33 +150,33 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
     <a class="lk hot" href="/Reto90/" id="reto">
       <span class="bd shine" id="reto-bd">Nuevo</span>
       <img class="cut" src="/assets/leandro-recorte.webp?v=6" alt="" loading="lazy">
-      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
+      <span class="ic ic3d"><img src="/assets/v/ic/estrella.webp" alt="" width="256" height="256"></span>
       <span class="tx"><b>Reto ELESFIT 90</b><small id="reto-sub">90 días con un plan claro · desde $30.000</small><span class="cd" id="cd" aria-label="Cuenta regresiva"></span></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <a class="lk ph" href="/"><span class="bgp"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy"></span>
-      <span class="ic"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span>
+      <span class="ic ic3d"><img src="/assets/v/ic/mancuerna.webp" alt="" width="256" height="256"></span>
       <span class="tx"><b>Asesorías online</b><small>Plan a tu medida, app y seguimiento · Base, Pro y Élite</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <a class="lk" href="/#test">
-      <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17h.01"/></svg></span>
+      <span class="ic ic3d"><img src="/assets/v/ic/pregunta.webp" alt="" width="256" height="256"></span>
       <span class="tx"><b>¿Qué plan me conviene?</b><small>Test de 30 segundos</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <a class="lk ph" id="wa" href="#" target="_blank" rel="noopener"><span class="bgp"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:70% center"></span>
-      <span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+      <span class="ic ic3d"><img src="/assets/v/ic/chat.webp" alt="" width="256" height="256"></span>
       <span class="tx"><b>Escribime por WhatsApp</b><small>Consultame lo que necesites, sin compromiso</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <div class="row2">
       <a class="lk" id="rec" href="#" target="_blank" rel="noopener">
-        <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2.5z"/><path d="M8 7h7M8 11h5"/></svg></span>
-        <span class="tx"><b>Recetario</b><small>32 recetas fit</small></span><img class="art" src="/assets/ilus/bowl.svg" alt="">
+        <span class="ic ic3d"><img src="/assets/v/ic/recetario.webp" alt="" width="256" height="256"></span>
+        <span class="tx"><b>Recetario</b><small>32 recetas fit</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt=""><img src="/assets/v/food/r09.webp" alt=""></span>
         <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <a class="lk" href="/#resultados">
-        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 4 3 5-7"/></svg></span>
+        <span class="ic ic3d"><img src="/assets/v/ic/progreso.webp" alt="" width="256" height="256"></span>
         <span class="tx"><b>Resultados</b><small>Alumnos reales</small></span><span class="mini"><img src="/assets/resultados/rodrigo-antes.webp" alt=""><img src="/assets/resultados/rodrigo-despues.webp" alt=""></span>
         <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </a>
@@ -175,12 +184,12 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
     <p class="sec">Alumnos</p>
     <div class="row2">
       <a class="lk" href="https://elesfit.planni.ar/login">
-        <span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+        <span class="ic ic3d"><img src="/assets/v/ic/celular.webp" alt="" width="256" height="256"></span>
         <span class="tx"><b>App PLANNI</b><small>Asesorías</small></span>
         <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </a>
       <a class="lk" href="/Reto90/mapa/">
-        <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span>
+        <span class="ic ic3d"><img src="/assets/v/ic/mapa.webp" alt="" width="256" height="256"></span>
         <span class="tx"><b>Mi mapa</b><small>Reto 90</small></span>
         <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       </a>

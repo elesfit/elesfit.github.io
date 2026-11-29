@@ -520,6 +520,27 @@ html[data-theme="light"] body:after{opacity:.04}
 #plan-elite .ic svg{stroke:#1a1405!important;filter:none}
 #plan-elite h3{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
 .pk:last-of-type{border-color:rgba(212,175,55,.4)}
+
+/* ===== recursos visuales ===== */
+.tab .tn{position:relative}.tab .tbi{position:absolute;left:-4px;top:calc(100% + 6px);width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.ic3{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px rgba(0,0,0,.45))}
+.statbar .sb .sbi{width:46px;height:46px;flex:0 0 46px;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.ic.ic3d{background:none!important;box-shadow:none!important;border:0!important;width:72px!important;height:72px!important}
+.ic.ic3d:before{display:none}
+.gci{position:absolute;top:16px;left:16px;width:64px;height:64px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.6));transition:transform .4s}
+.gc:hover .gci{transform:rotate(-8deg) scale(1.1)}
+.fthumbs{display:flex;gap:6px;margin-top:10px}
+.fthumbs img{width:46px;height:46px;object-fit:cover;border-radius:10px;border:1px solid var(--ln)}
+.h2i{width:1.15em;height:1.15em;vertical-align:-.18em;margin-right:.18em;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.vbg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.vbg video{width:100%;height:100%;object-fit:cover;opacity:var(--o,.5);mix-blend-mode:screen}
+html[data-theme="light"] .vbg{display:none}
+.final,#resultados,.plans-sec{position:relative}
+#resultados>*:not(.vbg),.final>*:not(.vbg),.plans-sec>*:not(.sbg){position:relative;z-index:1}
+.hero .vbg{z-index:1}.hero .hero-in{z-index:2}
+.sbg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;opacity:.12;-webkit-mask:linear-gradient(180deg,transparent,#000 20%,#000 80%,transparent)}
+html[data-theme="light"] .sbg{opacity:.06}
+@media (max-width:760px){.gci{width:52px;height:52px}.statbar .sb .sbi{width:38px;height:38px;flex-basis:38px}}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
@@ -557,7 +578,7 @@ html[data-theme="light"] body:after{opacity:.04}
 <main id="contenido">
 
 <!-- HERO -->
-<section class="hero" id="inicio" aria-labelledby="hero-title">
+<section class="hero" id="inicio" aria-labelledby="hero-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/humo-h" data-v="/assets/v/vid/humo-v" style="--o:0.45"><video muted loop playsinline preload="none"></video></div>
   <div class="hero-bg"><img src="/assets/leandro-gym.webp" alt="Leandro Espinosa en el gimnasio" width="1024" height="1536" fetchpriority="high"></div>
   <div class="vt" aria-hidden="true"><span>ELESFIT</span><span>1:1</span></div>
   <div class="wrap hero-in">
@@ -583,10 +604,10 @@ html[data-theme="light"] body:after{opacity:.04}
       </aside>
     </div>
     <div class="statbar rv">
-      <div class="sb"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg><div><b>+5</b><span>Años de<br>experiencia</span></div></div>
-      <div class="sb"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><div><b>1:1</b><span>Plan hecho<br>para vos</span></div></div>
-      <div class="sb"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><div><b class="st" role="img" aria-label="5 de 5 estrellas">★★★★★</b><span>Reseñas de<br>alumnos reales</span></div></div>
-      <div class="sb"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><div><b>App</b><span>Tu plan<br>en PLANNI</span></div></div>
+      <div class="sb"><img class="sbi" src="/assets/v/ic/mancuerna.webp" alt="" width="256" height="256" loading="lazy"><div><b>+5</b><span>Años de<br>experiencia</span></div></div>
+      <div class="sb"><img class="sbi" src="/assets/v/ic/objetivo.webp" alt="" width="256" height="256" loading="lazy"><div><b>1:1</b><span>Plan hecho<br>para vos</span></div></div>
+      <div class="sb"><img class="sbi" src="/assets/v/ic/estrella.webp" alt="" width="256" height="256" loading="lazy"><div><b class="st" role="img" aria-label="5 de 5 estrellas">★★★★★</b><span>Reseñas de<br>alumnos reales</span></div></div>
+      <div class="sb"><img class="sbi" src="/assets/v/ic/celular.webp" alt="" width="256" height="256" loading="lazy"><div><b>App</b><span>Tu plan<br>en PLANNI</span></div></div>
     </div>
   </div>
 </section>
@@ -664,9 +685,9 @@ html[data-theme="light"] body:after{opacity:.04}
       <p class="lead">Tocá el que más se parece a lo que buscás y escribime directo. Te respondo con el plan que mejor te sirve.</p>
     </div>
     <div class="goals sw">
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20bajar%20grasa.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy"></span><span class="in"><span class="bn">01</span><small>Objetivo 01</small><strong>Bajar grasa</strong><p>Mejorar tu composición corporal sin vivir a dieta, con un plan que puedas sostener.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20ganar%20m%C3%BAsculo.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-portrait-editorial.webp" alt="" loading="lazy" style="object-position:center 30%"></span><span class="in"><span class="bn">02</span><small>Objetivo 02</small><strong>Ganar músculo</strong><p>Entrenamiento progresivo y bien planificado para ganar masa muscular y fuerza.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20empezar%20a%20entrenar%20con%20un%20plan.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:62% center"></span><span class="in"><span class="bn">03</span><small>Objetivo 03</small><strong>Entrenar con orden</strong><p>Dejar de improvisar: saber qué hacer cada día, en casa o en el gimnasio.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20bajar%20grasa.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy"></span><span class="in"><img class="gci" src="/assets/v/ic/fuego.webp" alt="" width="256" height="256" loading="lazy"><span class="bn">01</span><small>Objetivo 01</small><strong>Bajar grasa</strong><p>Mejorar tu composición corporal sin vivir a dieta, con un plan que puedas sostener.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20ganar%20m%C3%BAsculo.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-portrait-editorial.webp" alt="" loading="lazy" style="object-position:center 30%"></span><span class="in"><img class="gci" src="/assets/v/ic/biceps.webp" alt="" width="256" height="256" loading="lazy"><span class="bn">02</span><small>Objetivo 02</small><strong>Ganar músculo</strong><p>Entrenamiento progresivo y bien planificado para ganar masa muscular y fuerza.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20empezar%20a%20entrenar%20con%20un%20plan.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:62% center"></span><span class="in"><img class="gci" src="/assets/v/ic/mancuerna.webp" alt="" width="256" height="256" loading="lazy"><span class="bn">03</span><small>Objetivo 03</small><strong>Entrenar con orden</strong><p>Dejar de improvisar: saber qué hacer cada día, en casa o en el gimnasio.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
     </div>
     <div class="fit rv sw">
       <div class="yes"><h3>Es para vos si…</h3><ul><li>Empezás o volvés a entrenar y querés hacerlo bien desde el inicio.</li><li>Entrenás hace tiempo pero sentís que no avanzás.</li><li>Querés un plan a tu medida, en casa o en el gimnasio.</li><li>Querés que alguien siga tu progreso y ajuste el plan.</li></ul></div>
@@ -678,7 +699,7 @@ html[data-theme="light"] body:after{opacity:.04}
 
 
 <!-- 04 RESULTADOS -->
-<section class="sec" id="resultados" aria-labelledby="resultados-title">
+<section class="sec" id="resultados" aria-labelledby="resultados-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/chispas-h" data-v="/assets/v/vid/chispas-v" style="--o:0.35"><video muted loop playsinline preload="none"></video></div>
   <div class="wrap">
     <div class="head rv">
       <div><span class="kick"><b>04</b>Resultados y experiencias</span><h2 id="resultados-title">Lo que cuentan quienes <em>entrenan conmigo.</em></h2></div>
@@ -714,7 +735,7 @@ html[data-theme="light"] body:after{opacity:.04}
   <div class="wrap test">
     <div class="rv">
       <span class="kick"><b>05</b>Test de 30 segundos</span>
-      <h2 id="test-title">¿Qué plan <em>te conviene?</em></h2>
+      <h2 id="test-title"><img class="h2i" src="/assets/v/ic/pregunta.webp" alt="" width="256" height="256" loading="lazy">¿Qué plan <em>te conviene?</em></h2>
       <p class="lead" style="margin-top:16px">Respondé tres preguntas y te digo cuál es el plan para vos.</p>
       <div data-plan-test class="stepper"><div class="tprog"><span data-step-lbl>Pregunta 1 de 3</span><div class="tr"><i data-step-bar></i></div><button type="button" class="tback" data-step-back hidden>‹ Volver</button></div>
         <fieldset class="tq"><legend><span>01</span>¿Cuánta experiencia tenés entrenando?</legend><div class="opts"><button type="button" data-q="q1" data-value="nuevo" aria-pressed="false">Estoy empezando o volviendo</button><button type="button" data-q="q1" data-value="exp" aria-pressed="false">Entreno hace tiempo</button></div></fieldset>
@@ -739,7 +760,7 @@ html[data-theme="light"] body:after{opacity:.04}
 </section>
 
 <!-- 06 PLANES -->
-<section class="sec plans-sec" id="planes" aria-labelledby="planes-title">
+<section class="sec plans-sec" id="planes" aria-labelledby="planes-title"><div class="sbg" aria-hidden="true" style="background-image:url(/assets/v/gimnasio-rojo.webp)"></div>
   <div class="wrap">
     <div class="head rv" data-currency-switcher>
       <div><span class="kick"><b>06</b>Planes</span><h2 id="planes-title">Elegí cuánto <span class="out">acompañamiento</span> necesitás.</h2></div>
@@ -752,7 +773,7 @@ html[data-theme="light"] body:after{opacity:.04}
     <div class="plans sw">
       <article class="pc rv" id="plan-base" data-plan-card data-plan-key="base" data-plan-name="ELESFIT Base" data-price-ars="$20.000" data-price-usd="USD 25" data-mp-url="https://mpago.la/1ynkFtq">
         <span class="bgn" aria-hidden="true">01</span>
-        <span class="ic i3d"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <span class="ic ic3d"><img class="ic3" src="/assets/v/ic/plan.webp" alt="" width="256" height="256" loading="lazy"></span>
         <h3>Base</h3><p class="for">Para vos si ya sabés entrenar y querés un plan a medida.</p>
         <div class="price"><b data-plan-price>$20.000</b><span data-plan-period>ARS / mes</span></div>
         <ul><li>Rutina personalizada para casa o gimnasio</li><li>App con ejercicios, series, repeticiones y descansos</li></ul>
@@ -763,7 +784,7 @@ html[data-theme="light"] body:after{opacity:.04}
       <article class="pc ft rv" id="plan-pro" data-plan-card data-plan-key="pro" data-plan-name="ELESFIT Pro" data-price-ars="$40.000" data-price-usd="USD 45" data-mp-url="https://mpago.la/1rNzmjq">
         <span class="badge">Más elegido</span>
         <span class="bgn" aria-hidden="true">02</span>
-        <span class="ic i3d"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span>
+        <span class="ic ic3d"><img class="ic3" src="/assets/v/ic/progreso.webp" alt="" width="256" height="256" loading="lazy"></span>
         <h3>Pro</h3><p class="for">Para vos si querés que alguien siga tu progreso y ajuste el plan.</p>
         <div class="price"><b data-plan-price>$40.000</b><span data-plan-period>ARS / mes</span><span class="pd" data-plan-perday data-perday-ars="Menos de $1.400 por día" data-perday-usd="Menos de USD 1,50 por día">Menos de $1.400 por día</span></div>
         <ul><li class="plus">Todo lo de Base, más</li><li>Soporte directo por WhatsApp</li><li>Ajustes mensuales, control y progresión de cargas</li></ul>
@@ -773,10 +794,10 @@ html[data-theme="light"] body:after{opacity:.04}
       </article>
       <article class="pc rv" id="plan-elite" data-plan-card data-plan-key="elite" data-plan-name="ELESFIT Élite" data-price-ars="$75.000" data-price-usd="USD 80" data-mp-url="https://mpago.la/1Wg2TU6">
         <span class="bgn" aria-hidden="true">03</span>
-        <span class="ic i3d"><svg viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg></span>
+        <span class="ic ic3d"><img class="ic3" src="/assets/v/ic/corona.webp" alt="" width="256" height="256" loading="lazy"></span>
         <h3>Élite</h3><p class="for">Para vos si querés corrección técnica y guía alimentaria.</p>
         <div class="price"><b data-plan-price>$75.000</b><span data-plan-period>ARS / mes</span></div>
-        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible</li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
+        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible<span class="fthumbs"><img src="/assets/v/food/g04.webp" alt="" loading="lazy"><img src="/assets/v/food/g07.webp" alt="" loading="lazy"><img src="/assets/v/food/g01.webp" alt="" loading="lazy"><img src="/assets/v/food/g08.webp" alt="" loading="lazy"></span></li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
         <a class="btn gh blk" data-plan-cta href="https://mpago.la/1Wg2TU6" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
         <p class="note" data-plan-note>Pago en pesos argentinos mediante Mercado Pago.</p>
         <a class="after" href="/bienvenido/?plan=elite">¿Ya pagaste? Seguí tu incorporación</a>
@@ -851,7 +872,7 @@ html[data-theme="light"] body:after{opacity:.04}
 </section>
 
 <!-- 09 CIERRE -->
-<section class="final" id="contacto" aria-labelledby="contact-title">
+<section class="final" id="contacto" aria-labelledby="contact-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/luz-h" data-v="/assets/v/vid/luz-v" style="--o:0.7"><video muted loop playsinline preload="none"></video></div>
   <div class="bg"><img src="/assets/leandro-deadlift.webp" alt="" aria-hidden="true" loading="lazy"></div>
   <div class="wrap rv">
     <span class="kick"><b>09</b>Tu próximo paso</span>
@@ -989,6 +1010,13 @@ st.addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)retur
 back.addEventListener("click",()=>show(i-1));show(0);})();
 /* Carruseles en celular */
 document.querySelectorAll(".sw").forEach(sw=>{const n=sw.children.length;const bar=document.createElement("div");bar.className="swbar";bar.innerHTML='<button type="button" aria-label="Anterior">‹</button><div class="tr"><i></i></div><small>1/'+n+'</small><button type="button" aria-label="Siguiente">›</button>';sw.after(bar);const fill=bar.querySelector("i"),lab=bar.querySelector("small"),[pv,nx]=bar.querySelectorAll("button");const step=()=>sw.children[0].getBoundingClientRect().width+12;const up=()=>{const max=sw.scrollWidth-sw.clientWidth;const r=max>0?sw.scrollLeft/max:1;const k=Math.min(n,Math.round(r*(n-1))+1);fill.style.width=(k/n*100)+"%";lab.textContent=k+"/"+n;};sw.addEventListener("scroll",up,{passive:true});up();pv.onclick=()=>sw.scrollBy({left:-step(),behavior:"smooth"});nx.onclick=()=>sw.scrollBy({left:step(),behavior:"smooth"});});
+</script>
+<script>
+/* Videos de fondo: cargan solo cuando se ven */
+(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;
+const pick=b=>(innerWidth<innerHeight?b.dataset.v:b.dataset.h);
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector("video");if(e.isIntersecting){if(!v.src){v.poster=pick(e.target)+".webp";v.src=pick(e.target)+".mp4";}v.play().catch(()=>{});}else v.pause();}),{rootMargin:"120px"});
+document.querySelectorAll(".vbg").forEach(b=>io.observe(b));})();
 </script>
 </body>
 </html>
