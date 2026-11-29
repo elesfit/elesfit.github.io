@@ -807,9 +807,9 @@ html[data-theme="light"] .sbg{opacity:.06}
       </article>
     </div>
     <div class="packs rv" id="packs">
-      <div class="pk-h"><span class="kick" style="margin:0">Ahorrá</span><h3>Pack 3 meses <em>con 10% off</em></h3><p>Pagás los 3 meses juntos con Mercado Pago y te asegurás el proceso completo. Solo en pesos. Después de pagar, seguí en <a href="/bienvenido/" style="text-decoration:underline;text-decoration-color:var(--r)">/bienvenido</a>.</p></div>
-      <div class="pk"><b>Pro · 3 meses</b><s>$120.000</s><strong>$108.000</strong><small>Ahorrás $12.000</small><a class="btn blk" href="https://mpago.la/1xLtrPF" target="_blank" rel="noopener">Pagar pack Pro</a></div>
-      <div class="pk"><b>Élite · 3 meses</b><s>$225.000</s><strong>$202.500</strong><small>Ahorrás $22.500</small><a class="btn gh blk" href="https://mpago.la/2XJEJ8A" target="_blank" rel="noopener">Pagar pack Élite</a></div>
+      <div class="pk-h"><span class="kick" style="margin:0">Ahorrá</span><h3>Pack 3 meses <em>con 10% off</em></h3><p data-pk-note>Pagás los 3 meses juntos con Mercado Pago y te asegurás el proceso completo. Después de pagar, seguí en <a href="/bienvenido/" style="text-decoration:underline;text-decoration-color:var(--r)">/bienvenido</a>.</p></div>
+      <div class="pk" data-pk data-pk-name="Pro" data-ars="$120.000|$108.000|Ahorrás $12.000|https://mpago.la/1xLtrPF" data-usd="USD 135|USD 120|Ahorrás USD 15"><b>Pro · 3 meses</b><s>$120.000</s><strong>$108.000</strong><small>Ahorrás $12.000</small><a class="btn blk" href="https://mpago.la/1xLtrPF" target="_blank" rel="noopener">Pagar pack Pro</a></div>
+      <div class="pk" data-pk data-pk-name="Élite" data-ars="$225.000|$202.500|Ahorrás $22.500|https://mpago.la/2XJEJ8A" data-usd="USD 240|USD 215|Ahorrás USD 25"><b>Élite · 3 meses</b><s>$225.000</s><strong>$202.500</strong><small>Ahorrás $22.500</small><a class="btn gh blk" href="https://mpago.la/2XJEJ8A" target="_blank" rel="noopener">Pagar pack Élite</a></div>
     </div>
     <div class="howto rv"><h3>Cómo empezar en <em>3 pasos</em></h3><p class="fine" style="margin:6px 0 18px">Ni crear una cuenta ni completar el formulario activan el plan: tu acceso se habilita cuando verifico el pago y tus datos.</p><ol class="steps rv sw">
       <li><span class="sn">01</span><h3>Elegí y pagá</h3><p>Elegí Base, Pro o Élite. En pesos pagás con Mercado Pago; en dólares coordinamos por WhatsApp.</p></li>
@@ -868,7 +868,7 @@ html[data-theme="light"] .sbg{opacity:.06}
       <details><summary>¿Qué tengo que hacer después del pago?</summary><p>En <a href="/bienvenido/">/bienvenido</a>, compartí manualmente el comprobante por WhatsApp y seguí el enlace a <a href="/registro/">/registro</a> para completar en Tally siete datos básicos. Revisaré el comprobante y tus datos. Una vez verificada la contratación, prepararé tu plan en PLANNI y te daré acceso cuando esté listo. La visita a la página no confirma el pago.</p></details>
       <details><summary>¿Completar el formulario o crear una cuenta activa mi plan?</summary><p>No. El formulario de ingreso no confirma el pago ni activa el acceso automáticamente. Primero reviso el comprobante y tus datos; cuando la contratación esté verificada, preparo tu plan y te otorgo acceso a PLANNI cuando esté listo. El cuestionario completo de evaluación se completa luego dentro de la plataforma.</p></details>
       <details><summary>¿Cómo mantengo el acceso a mi plan?</summary><p>La asesoría se organiza mes a mes. Para continuar con la asesoría, coordinamos el pago y el seguimiento mensual. Si no se renueva, el acceso al plan puede deshabilitarse. Consultame si necesitás conocer los detalles.</p></details>
-      <details><summary>¿Puedo pagar varios meses juntos?</summary><p>Sí. Pro y Élite tienen un pack de 3 meses con 10% de descuento, en pesos, que pagás directo con Mercado Pago desde la sección de planes. Después seguís en <a href="/bienvenido/">/bienvenido</a>.</p></details>
+      <details><summary>¿Puedo pagar varios meses juntos?</summary><p>Sí. Pro y Élite tienen un pack de 3 meses con descuento: en pesos lo pagás directo con Mercado Pago (10% off) y en dólares queda en USD 120 el Pro y USD 215 el Élite, que coordinás por WhatsApp. Después seguís en <a href="/bienvenido/">/bienvenido</a>.</p></details>
       <details><summary>¿No sé qué plan elegir?</summary><p>Escribime y contame tu objetivo, dónde entrenás y qué tipo de acompañamiento buscás. Lo vemos juntos por mensaje, gratis y sin compromiso. También podés hacer el <a href="#test">test de 30 segundos</a>.</p></details>
     </div>
   </div>
@@ -962,6 +962,13 @@ html[data-theme="light"] .sbg{opacity:.06}
         else if (mp) { cta.href = mp; cta.textContent = 'Pagar con Mercado Pago'; pn.textContent = 'Pago en pesos argentinos mediante Mercado Pago.'; }
         else { cta.href = waLink(`Hola Lean, vi los planes en la web de ELESFIT y me interesa el plan ${name} (${amount} ARS por mes). ¿Me compartís el enlace de Mercado Pago para empezar?`); cta.textContent = 'Pedir link de Mercado Pago'; pn.textContent = 'Te comparto por WhatsApp el enlace de Mercado Pago.'; }
       });
+      $$('[data-pk]').forEach(pk => {
+        const [antes, ahora, ahorro, mp] = (usd ? pk.dataset.usd : pk.dataset.ars).split('|'), a = pk.querySelector('a');
+        pk.querySelector('s').textContent = antes; pk.querySelector('strong').textContent = ahora; pk.querySelector('small').textContent = ahorro;
+        if (usd) { a.href = waLink(`Hola Lean, vengo desde la web de ELESFIT. Me interesa el pack de 3 meses del plan ${pk.dataset.pkName} (${ahora}). ¿Cómo puedo abonarlo en dólares?`); a.textContent = `Consultar pack ${pk.dataset.pkName} en USD`; }
+        else { a.href = mp; a.textContent = `Pagar pack ${pk.dataset.pkName}`; }
+      });
+      const pkn = $('[data-pk-note]'); if (pkn) pkn.firstChild.textContent = usd ? 'Pagás los 3 meses juntos y te asegurás el proceso completo. En dólares, el botón abre WhatsApp para coordinar el pago. Después de pagar, seguí en ' : 'Pagás los 3 meses juntos con Mercado Pago y te asegurás el proceso completo. Después de pagar, seguí en ';
       note.textContent = usd ? 'En dólares, cada plan muestra su precio mensual y abre WhatsApp para consultar los medios de pago.' : 'En pesos argentinos, cada botón abre el enlace de pago de Mercado Pago.';
       listeners.forEach(f => f());
     };
