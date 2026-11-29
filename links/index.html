@@ -134,6 +134,19 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
 
 /* marquesinas siempre en movimiento */
 @media (prefers-reduced-motion:reduce){.mq div{animation:mq 30s linear infinite!important}}
+.tagl{font-family:Oswald;text-transform:uppercase;font-size:15px;letter-spacing:.03em;line-height:1.3;margin-top:10px}
+.tagl em{font-style:normal;color:var(--r)}
+.lk.res{flex-wrap:wrap;row-gap:12px}
+.lk.res .ba{flex-basis:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lk.res .ba span{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden;border:1px solid var(--ln)}
+.lk.res .ba img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.lk.res .ba img:first-child{filter:grayscale(1) brightness(.85)}
+#rec{overflow:hidden;isolation:isolate;padding-right:110px}
+#rec .ar{position:absolute;right:14px}
+.alu{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 8px;margin-top:10px;font-size:12px;color:var(--g)}
+.alu span{width:100%;text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.alu a{border:1px solid var(--ln);border-radius:999px;padding:7px 14px;color:var(--soft);font-weight:500}
+.alu a:hover{border-color:var(--r);color:var(--fg)}
 </style>
 </head>
 <body>
@@ -146,6 +159,7 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
     <div class="av"><img src="/assets/leandro-avatar.webp?v=3" alt="Leandro Espinosa" width="320" height="320"></div><span class="ok" aria-label="Cuenta oficial"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
     <h1>Leandro <em>Espinosa</em></h1>
     <p class="hd">Entrenador personal · Instructor de musculación</p>
+    <p class="tagl">Entrenamiento con seguimiento real:<br><em>medimos, ajustamos y progresás.</em></p>
     <div class="tags"><span><i>+5</i>años</span><span><i>+50</i>alumnos</span><span><i>✦</i>Online y presencial</span></div>
   </header>
 
@@ -162,6 +176,12 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
       <span class="tx"><b>Asesorías online</b><small>Plan a tu medida, app y seguimiento · Base, Pro y Élite</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
+    <a class="lk res" href="/#resultados">
+      <span class="ic ic3d"><img src="/assets/v/ic/progreso.webp" alt="" width="256" height="256"></span>
+      <span class="tx"><b>Resultados reales</b><small>Antes y después de alumnos que entrenan conmigo</small></span>
+      <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      <span class="ba"><span><img src="/assets/resultados/maribel-antes.webp" alt="" loading="lazy"><img src="/assets/resultados/maribel-despues.webp" alt="" loading="lazy"></span><span><img src="/assets/resultados/rodrigo-antes.webp" alt="" loading="lazy"><img src="/assets/resultados/rodrigo-despues.webp" alt="" loading="lazy"></span><span><img src="/assets/resultados/rebeca-antes.webp" alt="" loading="lazy"><img src="/assets/resultados/rebeca-despues.webp" alt="" loading="lazy"></span></span>
+    </a>
     <a class="lk" href="/#test">
       <span class="ic ic3d"><img src="/assets/v/ic/pregunta.webp" alt="" width="256" height="256"></span>
       <span class="tx"><b>¿Qué plan me conviene?</b><small>Test de 30 segundos</small></span>
@@ -172,32 +192,13 @@ html[data-theme="light"] .lk.ph .bgp:after{background:linear-gradient(90deg,var(
       <span class="tx"><b>Escribime por WhatsApp</b><small>Consultame lo que necesites, sin compromiso</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-    <div class="row2">
-      <a class="lk" id="rec" href="/recetario/">
-        <span class="ic ic3d"><img src="/assets/v/ic/recetario.webp" alt="" width="256" height="256"></span>
-        <span class="tx"><b>Recetario</b><small>32 recetas · $8.500</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt=""><img src="/assets/v/food/r09.webp" alt=""></span>
-        <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-      <a class="lk" href="/#resultados">
-        <span class="ic ic3d"><img src="/assets/v/ic/progreso.webp" alt="" width="256" height="256"></span>
-        <span class="tx"><b>Resultados</b><small>Alumnos reales</small></span><span class="mini"><img src="/assets/resultados/rodrigo-antes.webp" alt=""><img src="/assets/resultados/rodrigo-despues.webp" alt=""></span>
-        <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-    <p class="sec">Alumnos</p>
-    <div class="row2">
-      <a class="lk" href="https://elesfit.planni.ar/login">
-        <span class="ic ic3d"><img src="/assets/v/ic/celular.webp" alt="" width="256" height="256"></span>
-        <span class="tx"><b>App PLANNI</b><small>Asesorías</small></span>
-        <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-      <a class="lk" href="/Reto90/mapa/">
-        <span class="ic ic3d"><img src="/assets/v/ic/mapa.webp" alt="" width="256" height="256"></span>
-        <span class="tx"><b>Mi mapa</b><small>Reto 90</small></span>
-        <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-  </nav>
+    <a class="lk" id="rec" href="/recetario/">
+      <span class="ic ic3d"><img src="/assets/v/ic/recetario.webp" alt="" width="256" height="256"></span>
+      <span class="tx"><b>Recetario ELESFIT</b><small>32 recetas para acompañar tu entrenamiento · $8.500</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt=""><img src="/assets/v/food/r09.webp" alt=""></span>
+      <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <div class="alu"><span>¿Ya sos alumno?</span><a href="https://elesfit.planni.ar/login">App PLANNI</a><a href="/Reto90/mapa/">Mi mapa · Reto 90</a></div>
+
   <footer class="foot"><img src="/assets/logo-elesfit.png" alt="ELESFIT" width="240" height="117">© ELESFIT · elesfit.com.ar</footer>
 </main>
 <script>
