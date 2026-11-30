@@ -105,6 +105,21 @@ footer a{color:var(--r)}
 .buy{border-color:rgba(212,175,55,.22);box-shadow:0 22px 70px -38px rgba(212,175,55,.22),0 18px 54px -28px rgba(0,0,0,.9)}
 .cat{box-shadow:0 18px 48px -30px rgba(0,0,0,.9)}
 @media(max-width:760px){body{background-attachment:scroll;background-position:center center}}
+
+/* Tema claro accesible: textos oscuros sobre superficies claras y zonas hero oscuras */
+html[data-theme="light"]{--bg:#fff;--fg:#111;--card:#f5f5f5;--soft:rgba(0,0,0,.82);--g:#666;--ln:rgba(0,0,0,.14)}
+html[data-theme="light"] body{background-color:#fff;background-image:linear-gradient(180deg,rgba(255,255,255,.90),rgba(255,255,255,.94)),url('/assets/v/food/e06.webp');color:#111}
+html[data-theme="light"] .hero,html[data-theme="light"] .hero .wrap{color:#fff}
+html[data-theme="light"] .hero .bg:after{background:linear-gradient(180deg,rgba(0,0,0,.12),rgba(0,0,0,.42) 36%,rgba(0,0,0,.82) 72%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.25),transparent 58%)}
+html[data-theme="light"] .buy,html[data-theme="light"] .buy *{color:#fff}
+html[data-theme="light"] .buy .pr s,html[data-theme="light"] .buy .pr small,html[data-theme="light"] .buy .note{color:rgba(255,255,255,.78)}
+html[data-theme="light"] .buy .btn.gh{color:#fff;border-color:rgba(255,255,255,.28)}
+html[data-theme="light"] .sh,html[data-theme="light"] .sh h2,html[data-theme="light"] .sh p,html[data-theme="light"] .ft,html[data-theme="light"] .ft b,html[data-theme="light"] .ft span,html[data-theme="light"] .how,html[data-theme="light"] .how li,html[data-theme="light"] .how b,html[data-theme="light"] .how span,html[data-theme="light"] .disc,html[data-theme="light"] footer{color:#222}
+html[data-theme="light"] .ft,html[data-theme="light"] .how li{background:#f5f5f5;border-color:rgba(0,0,0,.12)}
+html[data-theme="light"] .ft span,html[data-theme="light"] .how span,html[data-theme="light"] .disc,html[data-theme="light"] footer{color:#555}
+html[data-theme="light"] .mbar{background:rgba(0,0,0,.94);color:#fff}
+html[data-theme="light"] .mbar *{color:#fff}
+
 </style>
 </head>
 <body>
