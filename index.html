@@ -593,6 +593,21 @@ html[data-theme="light"] .sbg{opacity:.06}
 @media(hover:none){.sc:hover,.ba:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.mq .tr{animation:none!important}.sc,.ba,.gc,.tab,.cmp .hl:after{transition:none!important}}
 
+
+/* Accesibilidad del tema claro: contraste consistente en toda la landing */
+html[data-theme="light"]{--g:#666666;--soft:rgba(0,0,0,.82);--ln:rgba(0,0,0,.14)}
+html[data-theme="light"] .hd,html[data-theme="light"] .hero,html[data-theme="light"] .sc,html[data-theme="light"] .gc,html[data-theme="light"] .split,html[data-theme="light"] .final,html[data-theme="light"] .pc.ft,html[data-theme="light"] .stage .phone,html[data-theme="light"] .tside,html[data-theme="light"] .mq.red,html[data-theme="light"] .tc.cta,html[data-theme="light"] .mbar{--g:#8C8C8C;--soft:rgba(255,255,255,.86);--ln:rgba(255,255,255,.18)}
+html[data-theme="light"] .fit>div,html[data-theme="light"] .pk,html[data-theme="light"] .tab,html[data-theme="light"] .ba,html[data-theme="light"] .fq,html[data-theme="light"] .tc,html[data-theme="light"] .pc:not(.ft),html[data-theme="light"] .help,html[data-theme="light"] .howto{color:#111}
+html[data-theme="light"] .fit li,html[data-theme="light"] .pk-h p,html[data-theme="light"] .tab p,html[data-theme="light"] .tab .chips span,html[data-theme="light"] .fq blockquote,html[data-theme="light"] .tc blockquote,html[data-theme="light"] .pc .for,html[data-theme="light"] .pc li,html[data-theme="light"] .pc .after,html[data-theme="light"] .help,html[data-theme="light"] .howto{color:#333}
+html[data-theme="light"] .tab small,html[data-theme="light"] .pk s,html[data-theme="light"] .pc .price span,html[data-theme="light"] .pc .note,html[data-theme="light"] .ft-top p,html[data-theme="light"] .ft-bot{color:#666}
+html[data-theme="light"] .opts button{color:#111;border-color:#c8c8c8}
+html[data-theme="light"] .opts button[aria-pressed="true"]{color:#fff}
+html[data-theme="light"] .cur button{color:#222}
+html[data-theme="light"] .cur button[aria-pressed="true"]{background:#111;color:#fff}
+html[data-theme="light"] .notfor{border-color:#aaa}
+html[data-theme="light"] .mm summary span:before,html[data-theme="light"] .mm summary span:after{background:#111}
+html[data-theme="light"] .mm-panel{color:#111}
+
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
