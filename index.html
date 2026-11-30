@@ -533,7 +533,7 @@ html[data-theme="light"] body:after{opacity:.04}
 .fthumbs img{width:46px;height:46px;object-fit:cover;border-radius:10px;border:1px solid var(--ln)}
 .h2i{width:1.15em;height:1.15em;vertical-align:-.18em;margin-right:.18em;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
 .vbg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
-.vbg video{width:100%;height:100%;object-fit:cover;opacity:var(--o,.5);mix-blend-mode:screen}
+.vbg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;mix-blend-mode:screen;transition:opacity 900ms ease;will-change:opacity}.vbg video.is-active{opacity:var(--o,.5)}.vbg video:not(.is-active){pointer-events:none}@media(prefers-reduced-motion:reduce){.vbg video{transition:none}}
 html[data-theme="light"] .vbg{display:none}
 .final,#resultados,.plans-sec{position:relative}
 #resultados>*:not(.vbg),.final>*:not(.vbg),.plans-sec>*:not(.sbg){position:relative;z-index:1}
@@ -544,6 +544,55 @@ html[data-theme="light"] .sbg{opacity:.06}
 
 /* marquesinas siempre en movimiento */
 @media (prefers-reduced-motion:reduce){.mq .tr{animation:mq 34s linear infinite!important}}
+
+/* ===== refinamiento visual ELESFIT · profundidad, luz y detalles premium ===== */
+#sistema,#app,#objetivos,#resultados,.about{isolation:isolate}
+#sistema:before,#app:before,.about:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(42% 34% at 82% 24%,rgba(212,175,55,.075),transparent 72%),
+    radial-gradient(55% 48% at 8% 78%,rgba(161,48,54,.16),transparent 72%);
+}
+#sistema .sys-intro{position:relative}
+#sistema .sys-intro:after{
+  content:"";display:block;width:min(100%,180px);height:1px;margin-top:24px;
+  background:linear-gradient(90deg,var(--r),rgba(212,175,55,.65),transparent);
+}
+.sc{box-shadow:0 22px 55px -38px rgba(0,0,0,.9);transition:border-color .35s,transform .45s,box-shadow .45s}
+.sc:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(145deg,rgba(212,175,55,.10),transparent 28%,transparent 72%,rgba(230,69,77,.10));
+  opacity:.48;transition:opacity .35s}
+.sc:hover{border-color:rgba(212,175,55,.38);transform:translateY(-5px);box-shadow:0 28px 70px -38px rgba(212,175,55,.22)}
+.sc:hover:before{opacity:1}
+.sc .bd{z-index:2}
+.sc .n{background:linear-gradient(120deg,#fff0b1,#D4AF37 55%,#9c7a1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sc .md img,.sc .md video{filter:grayscale(.82) contrast(1.12) brightness(.72)}
+.sc .md:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(60% 42% at 70% 20%,rgba(212,175,55,.12),transparent 75%),linear-gradient(135deg,rgba(161,48,54,.12),transparent 55%)}
+#app{background-image:radial-gradient(42% 38% at 82% 46%,rgba(212,175,55,.07),transparent 70%),radial-gradient(50% 45% at 12% 80%,rgba(161,48,54,.16),transparent 72%)}
+#app .head:after{content:"";display:block;position:absolute;right:0;bottom:-22px;width:160px;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.65),var(--r))}
+.stage .ring{border-color:rgba(212,175,55,.22)!important;box-shadow:0 0 45px rgba(212,175,55,.08),0 0 90px rgba(230,69,77,.12)}
+.stage .phone{box-shadow:0 0 0 1px rgba(212,175,55,.24),0 35px 90px -28px rgba(230,69,77,.48),0 0 70px rgba(212,175,55,.08)}
+.tab[aria-selected="true"]{box-shadow:inset 3px 0 0 var(--gold),0 12px 32px -24px rgba(212,175,55,.45)}
+.tab[aria-selected="true"] .tn{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gc{box-shadow:0 18px 48px -36px rgba(0,0,0,.9);transition:border-color .35s,box-shadow .35s}
+.gc:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid rgba(212,175,55,0);transition:border-color .35s}
+.gc:hover:after{border-color:rgba(212,175,55,.32)}
+.gc .bg:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(55% 35% at 75% 20%,rgba(212,175,55,.13),transparent 75%)}
+.gc .bn{ -webkit-text-stroke-color:rgba(212,175,55,.42)}
+.cmp{box-shadow:inset 0 0 0 1px rgba(212,175,55,.14)}
+.cmp .hl{background:var(--goldg);box-shadow:0 0 12px rgba(212,175,55,.55)}
+.cmp .hl:after{background:var(--goldg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23121212' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat;border:2px solid rgba(255,255,255,.8);box-shadow:0 6px 24px rgba(212,175,55,.28)}
+.ba{transition:border-color .3s,transform .3s,box-shadow .3s}
+.ba:hover{border-color:rgba(212,175,55,.35);transform:translateY(-3px);box-shadow:0 20px 45px -32px rgba(212,175,55,.3)}
+.fq{box-shadow:0 25px 70px -48px rgba(212,175,55,.22)}
+.fq .q{background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.about-im:before{border-color:rgba(212,175,55,.42)}
+.about-im .tag{background:linear-gradient(110deg,var(--r),#A13036 72%,#7b2228);box-shadow:6px 8px 24px rgba(0,0,0,.28)}
+.final .wrap:before{content:"";display:block;width:54px;height:2px;margin:0 auto 28px;background:var(--goldg);box-shadow:0 0 18px rgba(212,175,55,.45)}
+#plan-elite:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(120deg,rgba(255,243,184,.08),transparent 24%,transparent 78%,rgba(212,175,55,.06))}
+@media(hover:none){.sc:hover,.ba:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.mq .tr{animation:none!important}.sc,.ba,.gc,.tab,.cmp .hl:after{transition:none!important}}
+
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
@@ -581,7 +630,7 @@ html[data-theme="light"] .sbg{opacity:.06}
 <main id="contenido">
 
 <!-- HERO -->
-<section class="hero" id="inicio" aria-labelledby="hero-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/humo-h" data-v="/assets/v/vid/humo-v" style="--o:0.45"><video muted loop playsinline preload="none"></video></div>
+<section class="hero" id="inicio" aria-labelledby="hero-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/humo-h" data-v="/assets/v/vid/humo-v" style="--o:0.45"><video class="is-active" muted playsinline preload="none" aria-hidden="true"></video><video muted playsinline preload="none" aria-hidden="true"></video></div>
   <div class="hero-bg"><img src="/assets/leandro-gym.webp" alt="Leandro Espinosa en el gimnasio" width="1024" height="1536" fetchpriority="high"></div>
   <div class="vt" aria-hidden="true"><span>ELESFIT</span><span>1:1</span></div>
   <div class="wrap hero-in">
@@ -702,7 +751,7 @@ html[data-theme="light"] .sbg{opacity:.06}
 
 
 <!-- 04 RESULTADOS -->
-<section class="sec" id="resultados" aria-labelledby="resultados-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/chispas-h" data-v="/assets/v/vid/chispas-v" style="--o:0.35"><video muted loop playsinline preload="none"></video></div>
+<section class="sec" id="resultados" aria-labelledby="resultados-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/chispas-h" data-v="/assets/v/vid/chispas-v" style="--o:0.35"><video class="is-active" muted playsinline preload="none" aria-hidden="true"></video><video muted playsinline preload="none" aria-hidden="true"></video></div>
   <div class="wrap">
     <div class="head rv">
       <div><span class="kick"><b>04</b>Resultados y experiencias</span><h2 id="resultados-title">Lo que cuentan quienes <em>entrenan conmigo.</em></h2></div>
@@ -875,7 +924,7 @@ html[data-theme="light"] .sbg{opacity:.06}
 </section>
 
 <!-- 09 CIERRE -->
-<section class="final" id="contacto" aria-labelledby="contact-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/luz-h" data-v="/assets/v/vid/luz-v" style="--o:0.7"><video muted loop playsinline preload="none"></video></div>
+<section class="final" id="contacto" aria-labelledby="contact-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/luz-h" data-v="/assets/v/vid/luz-v" style="--o:0.7"><video class="is-active" muted playsinline preload="none" aria-hidden="true"></video><video muted playsinline preload="none" aria-hidden="true"></video></div>
   <div class="bg"><img src="/assets/leandro-deadlift.webp" alt="" aria-hidden="true" loading="lazy"></div>
   <div class="wrap rv">
     <span class="kick"><b>09</b>Tu próximo paso</span>
@@ -1022,11 +1071,51 @@ back.addEventListener("click",()=>show(i-1));show(0);})();
 document.querySelectorAll(".sw").forEach(sw=>{const n=sw.children.length;const bar=document.createElement("div");bar.className="swbar";bar.innerHTML='<button type="button" aria-label="Anterior">‹</button><div class="tr"><i></i></div><small>1/'+n+'</small><button type="button" aria-label="Siguiente">›</button>';sw.after(bar);const fill=bar.querySelector("i"),lab=bar.querySelector("small"),[pv,nx]=bar.querySelectorAll("button");const step=()=>sw.children[0].getBoundingClientRect().width+12;const up=()=>{const max=sw.scrollWidth-sw.clientWidth;const r=max>0?sw.scrollLeft/max:1;const k=Math.min(n,Math.round(r*(n-1))+1);fill.style.width=(k/n*100)+"%";lab.textContent=k+"/"+n;};sw.addEventListener("scroll",up,{passive:true});up();pv.onclick=()=>sw.scrollBy({left:-step(),behavior:"smooth"});nx.onclick=()=>sw.scrollBy({left:step(),behavior:"smooth"});});
 </script>
 <script>
-/* Videos de fondo: cargan solo cuando se ven */
-(function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;
+/* Videos de fondo: carga diferida y bucle con fundido cruzado */
+(function(){
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const pick=b=>(innerWidth<innerHeight?b.dataset.v:b.dataset.h);
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector("video");if(e.isIntersecting){if(!v.src){v.poster=pick(e.target)+".webp";v.src=pick(e.target)+".mp4";}v.play().catch(()=>{});}else v.pause();}),{rootMargin:"120px"});
-document.querySelectorAll(".vbg").forEach(b=>io.observe(b));})();
+document.querySelectorAll(".vbg").forEach(box=>{
+ const base=pick(box),videos=[...box.querySelectorAll("video")];
+ if(!base||videos.length<2)return;
+ videos.forEach(v=>{v.muted=true;v.playsInline=true;v.poster=base+".webp";});
+ if(reduce)return;
+ let active=0,busy=false,visible=false;
+ const load=()=>videos.forEach(v=>{if(!v.src){v.src=base+".mp4";v.load();}});
+ const play=()=>{if(!visible)return;load();videos[active].play().catch(()=>{});};
+ const crossfade=()=>{
+  if(busy||!visible)return;
+  busy=true;
+  const current=videos[active],nextIndex=1-active,next=videos[nextIndex];
+  next.currentTime=0;
+  next.play().then(()=>{
+   next.classList.add("is-active");
+   let finished=false;
+   const finish=()=>{
+    if(finished)return;finished=true;
+    current.pause();current.classList.remove("is-active");current.currentTime=0;
+    active=nextIndex;busy=false;
+   };
+   next.addEventListener("transitionend",e=>{if(e.propertyName==="opacity")finish();},{once:true});
+   setTimeout(finish,1100);
+  }).catch(()=>{busy=false;});
+ };
+ videos.forEach(v=>{
+  v.addEventListener("timeupdate",()=>{
+   if(v!==videos[active]||busy||!Number.isFinite(v.duration))return;
+   if(v.duration-v.currentTime<=1.15)crossfade();
+  });
+  v.addEventListener("ended",()=>{if(v===videos[active]&&!busy)crossfade();});
+ });
+ if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{
+   visible=e.isIntersecting;
+   if(visible)play();else videos.forEach(v=>v.pause());
+  }),{rootMargin:"120px"});
+  io.observe(box);
+ }else{visible=true;play();}
+});
+})();
 </script>
 </body>
 </html>
