@@ -41,7 +41,8 @@ h1,h2,h3{font-family:Oswald;text-transform:uppercase;line-height:1}
 .hero h1 span{display:block;font-family:Teko;font-size:1.15em;line-height:.8;color:var(--r)}
 .hero p.l{font-size:16px;color:rgba(255,255,255,.82);max-width:500px}
 .buy{background:rgba(18,18,18,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px}
-.book-preview{display:flex;justify-content:center;margin:-54px auto 14px;pointer-events:none}.book-preview img{width:min(150px,42%);height:auto;filter:drop-shadow(12px 18px 18px rgba(0,0,0,.65));transform:perspective(700px) rotateY(-9deg) rotateZ(-2deg);border-radius:4px}\n.buy .pr{display:flex;align-items:baseline;gap:10px}
+.book-preview{display:flex;justify-content:center;margin:-54px auto 14px;pointer-events:none}.book-preview img{width:min(150px,42%);height:auto;filter:drop-shadow(12px 18px 18px rgba(0,0,0,.65));transform:perspective(700px) rotateY(-9deg) rotateZ(-2deg);border-radius:4px}
+.buy .pr{display:flex;align-items:baseline;gap:10px}
 .buy .pr b{font-family:Teko;font-size:72px;line-height:.8}
 .buy .pr s{color:var(--g);font-size:15px}
 .buy .pr small{font-size:12px;color:rgba(255,255,255,.7)}
@@ -62,7 +63,8 @@ h1,h2,h3{font-family:Oswald;text-transform:uppercase;line-height:1}
 .cat:hover img{transform:scale(1.06)}
 .cat div{position:absolute;inset:auto 0 0 0;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff}
 .cat b{font-family:Teko;font-size:42px;line-height:.8;color:var(--r)}
-.cat h3{font-size:18px;margin-top:4px}\n.cats.five .cat h3{font-size:16px}
+.cat h3{font-size:18px;margin-top:4px}
+.cats.five .cat h3{font-size:16px}
 .strip{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);margin-top:14px}
 .trk{display:flex;gap:12px;width:max-content;animation:mq 70s linear infinite}
 .trk img{width:150px;height:186px;object-fit:cover;border-radius:16px;border:1px solid var(--ln)}
@@ -88,7 +90,8 @@ footer a{color:var(--r)}
 @media (max-width:760px){
   .hero .wrap{grid-template-columns:1fr;gap:20px}
   .hero{min-height:0;padding-top:300px}
-  .cats{grid-template-columns:repeat(2,1fr)}\n  .cats.five .cat:last-child{grid-column:span 2;aspect-ratio:16/7}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .cats.five .cat:last-child{grid-column:span 2;aspect-ratio:16/7}
   .feat{grid-template-columns:1fr 1fr}.ft{padding:14px}.ft b{font-size:15px}.ft span{font-size:12px}
   .how{grid-template-columns:1fr}
   .sec{padding:46px 0}
@@ -107,7 +110,8 @@ footer a{color:var(--r)}
       <h1>Comé rico<span>sin complicarte</span></h1>
       <p class="l">80 recetas caseras para sumar variedad a tu rutina. Organizadas en cinco secciones, con ingredientes, porciones, tiempos aproximados, preparación y sugerencias prácticas para adaptar o combinar cada opción.</p>
     </div>
-    <div class="buy" id="comprar">\n      <div class="book-preview"><img src="https://files.catbox.moe/ys43aj.png" alt="Portada del Recetario Fitness ELESFIT" loading="eager"></div>
+    <div class="buy" id="comprar">
+      <div class="book-preview"><img src="https://files.catbox.moe/ys43aj.png" alt="Portada del Recetario Fitness ELESFIT" loading="eager"></div>
       <div class="pr"><b>$8.500</b><small>pago único<br>en pesos</small></div>
       <ul>
         <li><img src="/assets/v/ic/recetario.webp" alt="">80 recetas con fotografías</li>
@@ -124,11 +128,12 @@ footer a{color:var(--r)}
 <section class="sec">
   <div class="wrap">
     <div class="sh"><h2>Lo que vas a <em>cocinar</em></h2><p>Encontrá ideas para cada momento del día. Las recetas incluyen ingredientes, porciones, tiempos aproximados, preparación y sugerencias prácticas.</p></div>
-    <div class="cats">
-      <div class="cat"><img src="/assets/v/food/r08.webp" alt="Pancakes de ricota y avena" loading="lazy"><div><b>8</b><h3>Desayunos y meriendas</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r09.webp" alt="Pollo al limón con arroz y brócoli" loading="lazy"><div><b>8</b><h3>Almuerzos y viandas</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r17.webp" alt="Pollo al horno con calabaza" loading="lazy"><div><b>8</b><h3>Cenas</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r26.webp" alt="Brownie de banana y cacao" loading="lazy"><div><b>8</b><h3>Dulces fit</h3></div></div>
+    <div class="cats five">
+      <div class="cat"><img src="/assets/v/food/r08.webp" alt="Desayuno o merienda" loading="lazy"><div><h3>Desayunos y meriendas</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r09.webp" alt="Almuerzo" loading="lazy"><div><h3>Almuerzos</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r17.webp" alt="Cena" loading="lazy"><div><h3>Cenas</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/g04.webp" alt="Colación" loading="lazy"><div><h3>Colaciones</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r26.webp" alt="Dulces y postres" loading="lazy"><div><h3>Dulces y postres</h3></div></div>
     </div>
   </div>
   <div class="strip" aria-hidden="true"><div class="trk" id="trk"></div></div>
@@ -136,12 +141,12 @@ footer a{color:var(--r)}
 
 <section class="sec" style="padding-top:10px">
   <div class="wrap">
-    <div class="sh"><h2>Pensado para <em>tu semana</em></h2></div>
+    <div class="sh"><h2>Más ideas para <em>organizarte</em></h2><p>Además de las recetas, tenés recursos para combinar opciones y planificar con flexibilidad.</p></div>
     <div class="feat">
-      <div class="ft"><img src="/assets/v/ic/cronometro.webp" alt=""><b>Rápidas</b><span>La mayoría en menos de 30 minutos.</span></div>
-      <div class="ft"><img src="/assets/v/ic/proteina.webp" alt=""><b>Con proteína</b><span>Para acompañar tu entrenamiento.</span></div>
-      <div class="ft"><img src="/assets/v/ic/plato.webp" alt=""><b>El plato ELESFIT</b><span>Verduras, proteína e hidratos en cada comida.</span></div>
-      <div class="ft"><img src="/assets/v/ic/regalo.webp" alt=""><b>Cociná una vez</b><span>Cómo dejar resuelta la semana en una hora el domingo.</span></div>
+      <div class="ft"><img src="/assets/v/ic/recetario.webp" alt=""><b>80 recetas</b><span>Opciones caseras con fotografías.</span></div>
+      <div class="ft"><img src="/assets/v/ic/calendario.webp" alt=""><b>4 menús semanales</b><span>Ideas flexibles para inspirarte y organizarte.</span></div>
+      <div class="ft"><img src="/assets/v/ic/objetivo.webp" alt=""><b>Variantes y combinaciones</b><span>Sugerencias para adaptar recetas a tu día.</span></div>
+      <div class="ft"><img src="/assets/v/ic/celular.webp" alt=""><b>94 páginas</b><span>Un PDF cómodo para consultar desde tus dispositivos.</span></div>
     </div>
   </div>
 </section>
