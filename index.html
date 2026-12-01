@@ -672,6 +672,9 @@ html[data-theme="light"] #app .tab[aria-selected="true"]{color:#111;background:#
 
 /* Mobile navigation and contrast pass */
  .hd{--glassc:0,0,0;--fg:#fff;--soft:#ddd;--ln:rgba(255,255,255,.18);--card:#121212}.hd.solid{background:#121212}.mm-panel{background:#121212;color:#fff;padding-bottom:calc(40px + env(safe-area-inset-bottom))}.mm-panel a{color:#fff}.mm-panel small{color:#E6454D}.nav a.stu:before{background:#E6454D;box-shadow:none}#app .tab[aria-selected="true"] .tn{background:none;color:#E6454D;-webkit-text-fill-color:#E6454D}#app .stage .cap{bottom:12px}#app .stage{padding:24px 12px 44px}#app .stage .phone{max-width:100%}@media(max-width:760px){#app .app-grid{grid-template-columns:minmax(0,1fr)}#app .stage{min-height:0;padding:24px 12px 44px}#app .stage .phone{--w:220px}#app .tab{grid-template-columns:36px minmax(0,1fr);padding:12px 10px}.hero .hero-cta .btn{min-height:54px}}
+
+/* Navigation audit */
+html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}#app .tab[aria-selected="true"] .chips{display:none}.mm-panel{overscroll-behavior:contain}.final h2{color:#fff}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
@@ -696,6 +699,7 @@ html[data-theme="light"] #app .tab[aria-selected="true"]{color:#111;background:#
         <nav class="mm-panel" aria-label="Menú">
           <small>Explorá ELESFIT</small>
           <a href="#sistema">El sistema</a><a href="#app">La app</a><a href="#objetivos">Tu objetivo</a><a href="#resultados">Resultados</a><a href="#test">¿Qué plan me conviene?</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a>
+          <small>Más de ELESFIT</small><a href="/Reto90/">Reto90</a><a href="/recetario/">Recetario</a><a href="/links/">Todos los accesos</a>
           <small>Alumnos</small>
           <a class="sm" href="https://elesfit.planni.ar/login">Ya soy alumno · Iniciar sesión</a>
           <a class="sm" href="https://elesfit.planni.ar/register">Crear cuenta de alumno</a>
