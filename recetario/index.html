@@ -171,6 +171,9 @@ html[data-theme="light"] .buy .ef-vector{color:#fff!important}.buy li .ef-vector
 
 /* Navigation audit */
 html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}
+/* Final responsive safeguards */
+@media(max-width:480px){.wrap{min-width:0}.btn{max-width:100%;white-space:normal;overflow-wrap:break-word}.head>*{min-width:0}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.vbg{display:none!important}}
 </style>
 </head>
 <body>
@@ -185,7 +188,7 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
       <p class="l">80 recetas caseras para comer rico, sumar variedad y organizar tu semana.</p>
     </div>
     <div class="buy" id="comprar">
-      <div class="book-preview"><img src="https://files.catbox.moe/ys43aj.png" alt="Portada del Recetario Fitness ELESFIT" loading="eager"></div>
+      <div class="book-preview"><img src="https://files.catbox.moe/ys43aj.png" alt="Portada del Recetario Fitness ELESFIT" loading="eager" decoding="async"></div>
       <div class="pr"><b>$8.500</b><small>pago único<br>en pesos</small></div>
       <ul>
         <li><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-3-7-3-10-2v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"/></svg>80 recetas con fotografías</li>
@@ -203,11 +206,11 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
   <div class="wrap">
     <div class="sh"><h2>80 recetas. <em>Cinco categorías.</em></h2><p>Encontrá ideas para cada momento del día. Las recetas incluyen ingredientes, porciones, tiempos aproximados, preparación y sugerencias prácticas.</p></div>
     <div class="cats five">
-      <div class="cat"><img src="/assets/v/food/r08.webp" alt="Desayuno o merienda" loading="lazy"><div><h3>Desayunos y meriendas</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r09.webp" alt="Almuerzo" loading="lazy"><div><h3>Almuerzos</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r17.webp" alt="Cena" loading="lazy"><div><h3>Cenas</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/g04.webp" alt="Colación" loading="lazy"><div><h3>Colaciones</h3></div></div>
-      <div class="cat"><img src="/assets/v/food/r26.webp" alt="Dulces y postres" loading="lazy"><div><h3>Dulces y postres</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r08.webp" alt="Desayuno o merienda" loading="lazy" decoding="async"><div><h3>Desayunos y meriendas</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r09.webp" alt="Almuerzo" loading="lazy" decoding="async"><div><h3>Almuerzos</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r17.webp" alt="Cena" loading="lazy" decoding="async"><div><h3>Cenas</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/g04.webp" alt="Colación" loading="lazy" decoding="async"><div><h3>Colaciones</h3></div></div>
+      <div class="cat"><img src="/assets/v/food/r26.webp" alt="Dulces y postres" loading="lazy" decoding="async"><div><h3>Dulces y postres</h3></div></div>
     </div>
   </div>
   <div class="strip" aria-hidden="true"><div class="trk" id="trk"></div></div>
@@ -254,7 +257,7 @@ const wa = t => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 document.querySelectorAll(".js-buy").forEach(a => a.href = LINK_PAGO || wa("Hola Leandro, quiero comprar el Recetario ELESFIT ($8.500)"));
 document.querySelectorAll(".js-wa").forEach(a => a.href = wa("Hola Leandro, tengo una consulta sobre el Recetario ELESFIT."));
 const codes = ["r01","r02","r04","r05","r06","r10","r11","r12","r13","r14","r15","r18","r19","r20","r21","r23","r25","r27","r28","r29","r31","r32"];
-const fimgs = codes.map(c => `<img src="/assets/v/food/${c}.webp" alt="" loading="lazy">`).join("");
+const fimgs = codes.map(c => `<img src="/assets/v/food/${c}.webp" alt="" loading="lazy" decoding="async">`).join("");
 document.getElementById("trk").innerHTML = fimgs + fimgs;
 const mb = document.getElementById("mbar"), buy = document.getElementById("comprar");
 new IntersectionObserver(e => mb.classList.toggle("on", !e[0].isIntersecting && scrollY > 200)).observe(buy);
