@@ -120,13 +120,35 @@ html[data-theme="light"] .ft span,html[data-theme="light"] .how span,html[data-t
 html[data-theme="light"] .mbar{background:rgba(0,0,0,.94);color:#fff}
 html[data-theme="light"] .mbar *{color:#fff}
 
+/* Editorial premium: local food photography and restrained surfaces */
+.hero .bg{overflow:hidden;background:#121212 url('/assets/v/food/e06.webp') center top/cover no-repeat}
+.hero .bg img{display:block;object-position:center 24%}
+.hero .bg:after,html[data-theme="light"] .hero .bg:after{background:linear-gradient(180deg,rgba(0,0,0,.16) 0%,rgba(0,0,0,.12) 24%,rgba(0,0,0,.54) 57%,rgba(0,0,0,.92) 100%),linear-gradient(90deg,rgba(0,0,0,.42),transparent 70%)}
+.hero .wrap{position:relative}
+.hero p.l{color:rgba(255,255,255,.92);text-shadow:0 1px 8px #000}
+.hero h1{text-shadow:0 2px 16px rgba(0,0,0,.55)}
+.buy{background:rgba(18,18,18,.94);border:1px solid rgba(255,255,255,.16);border-radius:16px;box-shadow:0 16px 40px -24px #000}
+.book-preview img{transform:none;filter:drop-shadow(0 8px 12px rgba(0,0,0,.45))}
+.btn{border-radius:10px;box-shadow:none}
+.ft,.how li,.cat{border-radius:12px;box-shadow:none}
+.ft img{width:44px;height:44px;filter:none}
+.sec:before{background:none}
+@media(max-width:760px){
+.hero{padding-top:clamp(245px,72vw,350px)}
+.hero .bg{background-size:100% auto;background-position:center top}
+.hero .bg img{height:clamp(340px,105vw,520px);object-position:center center}
+.hero .bg:after,html[data-theme="light"] .hero .bg:after{background:linear-gradient(180deg,rgba(0,0,0,.12) 0,transparent 110px,rgba(0,0,0,.38) 220px,#000 430px)}
+.hero .bg{background-color:#000}
+}
+@media(prefers-reduced-motion:reduce){.trk{animation:none}.cat img,.mbar{transition:none}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a href="/links/"><img src="/assets/logo-elesfit.png" alt="ELESFIT" width="240" height="117"></a><button class="thm" data-theme-toggle aria-label="Cambiar a vista clara u oscura"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button></div></header>
 
 <section class="hero">
-  <div class="bg"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3MbVkDx4dmiRUsmrEkYGOR2pasD/hf_20261130_080542_66abfa91-1430-4de6-9852-bf32b751c374.webp" alt="" fetchpriority="high"></div>
+  <div class="bg" aria-hidden="true"><img src="/assets/v/food/e06.webp" alt="" fetchpriority="high" decoding="async"></div>
   <div class="wrap">
     <div>
       <span class="tag"><i></i>Recetario digital · PDF</span>
