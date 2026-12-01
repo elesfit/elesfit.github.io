@@ -643,6 +643,20 @@ html[data-theme="light"] #contacto.final{background:#fff!important;color:#121212
 
 /* Final targeted alignment and contrast audit */
 .ic.ic3d{display:grid!important;place-items:center}.ic.ic3d>.ef-vector{width:32px;height:32px;margin:0}html[data-theme="light"] #contacto.final .kick b{color:#121212!important}html[data-theme="light"] #contacto.final .kick{color:#A13036!important}
+/* Premium editorial coaching */
+.hero{background:#000;--fg:#fff;--soft:#ddd;--inv:255,255,255;color:#fff;min-height: min(780px,95svh)}
+.hero .vt,.hero .qp,.hero .statbar,.hero .quick,.hero+.mq{display:none}
+.hero .hero-grid{grid-template-columns:minmax(0,680px);gap:0}
+.hero h1{font-size:clamp(52px,7.5vw,108px);letter-spacing:-.035em;line-height:.98}
+.hero h1 em{color:#E6454D}.hero .pill{border:0;background:none;padding:0;color:#ddd}
+.hero .hero-cta{gap:12px}.hero .hero-cta .gh{border-color:#aaa;color:#fff}
+.hero-bg img{filter:grayscale(.85) contrast(1.08) brightness(.9)}
+.hero-bg:after{background:linear-gradient(90deg,#000 10%,rgba(0,0,0,.7) 43%,transparent 85%),linear-gradient(0deg,#000,transparent 45%)}
+.hero .vbg{opacity:.3}
+.gc,.gc.rv,.gc.rv.in,.gc .bg,.gc .in{transform:none}.gc .bg{inset:0}.gc{border:0;box-shadow:none;border-radius:4px}.gc:after,.gc .bn{display:none}.gc .bg:after{background:linear-gradient(transparent,rgba(0,0,0,.9))}.gc .in{color:#fff}.gc p{color:#ddd}
+.pc,.pc.ft{border-radius:6px;box-shadow:none!important;transform:none;background:var(--card);color:var(--fg)}.pc .bgn{display:none}.pc .ic{background:transparent!important;box-shadow:none!important}.pc .badge{background:#E6454D;color:#fff}.plans-sec{background:var(--bg)}
+.sc{border-radius:6px;box-shadow:none}.sec h2{letter-spacing:-.025em}
+@media(max-width:760px){.hero{min-height:680px;padding-bottom:28px}.hero-bg img{width:100%;height:100%;object-position:60% 20%}.hero-bg:after{background:linear-gradient(0deg,#000 4%,rgba(0,0,0,.85) 30%,transparent 85%)}.hero h1{font-size:clamp(46px,12vw,68px)}.hero .hero-cta{flex-direction:column;align-items:stretch}.hero .hero-cta .btn{width:100%}}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
@@ -687,8 +701,8 @@ html[data-theme="light"] #contacto.final{background:#fff!important;color:#121212
     <div class="hero-grid">
       <div>
         <span class="pill"><i></i>Entrenamiento personalizado · Online y presencial</span>
-        <h1 id="hero-title">No necesitás <span class="o">otra rutina.</span><br><em>Necesitás un plan.</em></h1>
-        <p class="lead">Diseño tu entrenamiento según tu objetivo, tu nivel y tu tiempo. Lo seguís desde la app y lo ajustamos a medida que progresás.</p>
+        <h1 id="hero-title">Entrenamiento<br><em>a tu medida.</em></h1>
+        <p class="lead">Tu objetivo. Tu plan. Mi acompañamiento para que sigas progresando.</p>
         <div class="hero-cta">
           <a class="btn" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20consultarte%20por%20las%20asesor%C3%ADas%20ELESFIT." target="_blank" rel="noopener">Quiero mi plan <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
           <a class="btn gh" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20hacerte%20una%20consulta%20gratis%20para%20ver%20qu%C3%A9%20plan%20me%20conviene." target="_blank" rel="noopener">Consultame gratis</a>
@@ -725,7 +739,7 @@ html[data-theme="light"] #contacto.final{background:#fff!important;color:#121212
         <h2 id="sistema-title">Plan. App. <em>Entrenador.</em><br><span class="out">Todo conectado.</span></h2>
       </div>
       <div>
-        <p class="lead">No es una rutina en un PDF. Es un sistema de entrenamiento y seguimiento pensado para que sepas qué hacer, registres tu progreso y tengas a alguien que lo ajusta.</p>
+        <p class="lead">Entrená con un plan personalizado, registrá tu progreso y recibí el acompañamiento de tu entrenador.</p>
         <p class="fine">El video muestra una sesión presencial real como ejemplo de acompañamiento técnico. La asesoría online no incluye encuentros presenciales.</p>
       </div>
     </div>
