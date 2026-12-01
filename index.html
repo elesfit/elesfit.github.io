@@ -659,6 +659,13 @@ html[data-theme="light"] #contacto.final{background:#fff!important;color:#121212
 @media(max-width:760px){.hero{min-height:680px;padding-bottom:28px}.hero-bg img{width:100%;height:100%;object-position:60% 20%}.hero-bg:after{background:linear-gradient(0deg,#000 4%,rgba(0,0,0,.85) 30%,transparent 85%)}.hero h1{font-size:clamp(46px,12vw,68px)}.hero .hero-cta{flex-direction:column;align-items:stretch}.hero .hero-cta .btn{width:100%}}
 /* Product presentation */
 #app{background:var(--bg)}#app .app-grid{gap:clamp(24px,5vw,72px)}#app .stage{background:var(--card);border:0;border-radius:6px;box-shadow:none}#app .stage .ring,#app .stage .num{opacity:0}#app .stage .phone{box-shadow:0 0 0 1px #555,0 20px 45px -20px #000;transform:none}#app .tab{border-radius:0;box-shadow:none;background:transparent;border:0;border-bottom:1px solid var(--ln);text-align:left}#app .tab[aria-selected="true"]{border-left:3px solid #E6454D;background:var(--card)}#app .tab .chips{display:none}#app .tab p{line-height:1.5}#app .tab .tn{color:var(--r)}#app .stage .cap{color:var(--fg)}
+/* Shared ELESFIT interaction standards */
+:where(a,button,input,select,textarea):focus-visible{outline:2px solid #E6454D;outline-offset:4px}
+.btn{border-radius:4px;box-shadow:none!important;clip-path:none;min-height:54px;letter-spacing:.045em}
+.btn:hover{box-shadow:none!important}
+.btn:focus-visible{outline:2px solid #E6454D;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+html[data-theme="light"] #app .tab[aria-selected="true"]{color:#111;background:#f4f4f4}.hero .hero-cta .gh{color:#fff}.hero .hero-cta .btn:not(.gh){background:#A13036}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
