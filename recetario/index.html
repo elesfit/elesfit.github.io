@@ -155,6 +155,13 @@ html[data-theme="light"] .buy .ef-vector{color:#fff!important}.buy li .ef-vector
 .hero h1{font-family:Oswald,sans-serif;font-size:clamp(58px,8vw,108px);letter-spacing:-.035em;line-height:1;text-shadow:none}.hero h1 span{font-family:inherit;font-size:.82em;line-height:1.1;color:#E6454D}.hero .tag{border:0;background:transparent;padding:0;color:#fff}.hero .bg:after,html[data-theme="light"] .hero .bg:after{background:linear-gradient(0deg,#000 0%,rgba(0,0,0,.76) 28%,rgba(0,0,0,.08) 78%),linear-gradient(90deg,rgba(0,0,0,.38),transparent)}
 .buy{background:#121212;color:#fff;border:1px solid #333;border-radius:6px;box-shadow:none;backdrop-filter:none}.book-preview{margin:0 auto 18px}.book-preview img{width:min(190px,60%);filter:none}.buy ul{font-size:13px;gap:6px}.buy .note{color:#ddd}.cat,.ft,.how li{border-radius:4px;box-shadow:none}.ft,.how li{background:transparent;border:0;border-top:1px solid var(--ln)}.cat{border:0}.sh h2{letter-spacing:-.025em}.strip{display:none}
 @media(max-width:760px){.hero{padding-top:clamp(210px,62vw,320px);min-height:0}.hero h1{font-size:clamp(50px,12vw,75px)}.hero .wrap{gap:22px}.hero .bg:after,html[data-theme="light"] .hero .bg:after{background:linear-gradient(180deg,transparent 0,rgba(0,0,0,.22) 120px,#000 390px)}.book-preview img{width:145px}}
+/* Shared ELESFIT interaction standards */
+:where(a,button,input,select,textarea):focus-visible{outline:2px solid #E6454D;outline-offset:4px}
+.btn{border-radius:4px;box-shadow:none!important;clip-path:none;min-height:54px;letter-spacing:.045em}
+.btn:hover{box-shadow:none!important}
+.btn:focus-visible{outline:2px solid #E6454D;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+.hero .buy .btn:not(.gh){background:#A13036;color:#fff}
 </style>
 </head>
 <body>
