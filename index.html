@@ -675,6 +675,9 @@ html[data-theme="light"] #app .tab[aria-selected="true"]{color:#111;background:#
 
 /* Navigation audit */
 html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}}#app .tab[aria-selected="true"] .chips{display:none}.mm-panel{overscroll-behavior:contain}.final h2{color:#fff}
+/* Final responsive safeguards */
+@media(max-width:480px){.wrap{min-width:0}.btn{max-width:100%;white-space:normal;overflow-wrap:break-word}.head>*{min-width:0}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.vbg{display:none!important}}
 </style>
 <script>try{var t=localStorage.getItem("elesfit-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
@@ -768,7 +771,7 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
         <div class="bd"><span class="n">01</span><h3>Tu plan</h3><p>Una planificación hecha según tu objetivo, tu nivel, tu tiempo y si entrenás en casa o en el gimnasio.</p><a class="lk" href="#planes">Ver planes <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
       </article>
       <article class="sc rv">
-        <div class="md app"><div class="phone" style="--w:170px"><img src="/planni-inicio.webp" alt="Pantalla de inicio de PLANNI con el entrenamiento del día" width="600" height="1298" decoding="async"></div></div>
+        <div class="md app"><div class="phone" style="--w:170px"><img src="/planni-inicio.webp" alt="Pantalla de inicio de PLANNI con el entrenamiento del día" width="600" height="1298" decoding="async" loading="lazy"></div></div>
         <div class="bd"><span class="n">02</span><h3>Tu app</h3><p>Tu rutina, cada ejercicio y el registro de tus series en PLANNI, siempre en el bolsillo.</p><a class="lk" href="#app">Ver la app <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
       </article>
       <article class="sc rv">
@@ -799,12 +802,12 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
         <span class="num" data-stage-num>01</span>
         <span class="ring"></span>
         <div class="phone">
-          <img class="on" src="/planni-calendario.webp" alt="" width="600" height="1298" decoding="async">
-          <img src="/planni-tecnica.webp" alt="" width="600" height="1298" decoding="async">
-          <img src="/planni-registro.webp" alt="" width="600" height="1298" decoding="async">
-          <img src="/planni-nutricion.webp" alt="" width="600" height="1298" decoding="async">
-          <img src="/planni-progreso.webp" alt="" width="600" height="1298" decoding="async">
-          <img src="/planni-inicio.webp" alt="" width="600" height="1298" decoding="async">
+          <img class="on" src="/planni-calendario.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
+          <img src="/planni-tecnica.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
+          <img src="/planni-registro.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
+          <img src="/planni-nutricion.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
+          <img src="/planni-progreso.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
+          <img src="/planni-inicio.webp" alt="" width="600" height="1298" decoding="async" loading="lazy">
         </div>
         <span class="cap">PLANNI · <b data-stage-label>Entrenamiento</b></span>
       </div>
@@ -820,9 +823,9 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
       <p class="lead">Tocá el que más se parece a lo que buscás y escribime directo. Te respondo con el plan que mejor te sirve.</p>
     </div>
     <div class="goals sw">
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20bajar%20grasa.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 5 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-6 0 3 2 4 2 4 2-3 2-6 1-9Z"/></svg><span class="bn">01</span><small>Objetivo 01</small><strong>Bajar grasa</strong><p>Mejorar tu composición corporal sin vivir a dieta, con un plan que puedas sostener.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20ganar%20m%C3%BAsculo.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-portrait-editorial.webp" alt="" loading="lazy" style="object-position:center 30%"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c1-4 3-6 5-6l2 2 2-2-3-5-4 1-5 10c-1 4 3 7 8 7 5 0 8-3 8-7 0-3-4-5-7-2l-2 3"/></svg><span class="bn">02</span><small>Objetivo 02</small><strong>Ganar músculo</strong><p>Entrenamiento progresivo y bien planificado para ganar masa muscular y fuerza.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
-      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20empezar%20a%20entrenar%20con%20un%20plan.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:62% center"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg><span class="bn">03</span><small>Objetivo 03</small><strong>Entrenar con orden</strong><p>Dejar de improvisar: saber qué hacer cada día, en casa o en el gimnasio.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20bajar%20grasa.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy" decoding="async"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 5 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-6 0 3 2 4 2 4 2-3 2-6 1-9Z"/></svg><span class="bn">01</span><small>Objetivo 01</small><strong>Bajar grasa</strong><p>Mejorar tu composición corporal sin vivir a dieta, con un plan que puedas sostener.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20ganar%20m%C3%BAsculo.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-portrait-editorial.webp" alt="" loading="lazy" style="object-position:center 30%" decoding="async"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c1-4 3-6 5-6l2 2 2-2-3-5-4 1-5 10c-1 4 3 7 8 7 5 0 8-3 8-7 0-3-4-5-7-2l-2 3"/></svg><span class="bn">02</span><small>Objetivo 02</small><strong>Ganar músculo</strong><p>Entrenamiento progresivo y bien planificado para ganar masa muscular y fuerza.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
+      <a class="gc rv" href="https://wa.me/5491169128457?text=Hola%20Lean%2C%20quiero%20empezar%20a%20entrenar%20con%20un%20plan.%20%C2%BFQu%C3%A9%20plan%20me%20conviene%3F" target="_blank" rel="noopener"><span class="bg"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:62% center" decoding="async"></span><span class="in"><svg class="ef-vector gci" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg><span class="bn">03</span><small>Objetivo 03</small><strong>Entrenar con orden</strong><p>Dejar de improvisar: saber qué hacer cada día, en casa o en el gimnasio.</p><span class="go">Consultar <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></span></a>
     </div>
     <div class="fit rv sw">
       <div class="yes"><h3>Es para vos si…</h3><ul><li>Empezás o volvés a entrenar y querés hacerlo bien desde el inicio.</li><li>Entrenás hace tiempo pero sentís que no avanzás.</li><li>Querés un plan a tu medida, en casa o en el gimnasio.</li><li>Querés que alguien siga tu progreso y ajuste el plan.</li></ul></div>
@@ -841,9 +844,9 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
       <p class="lead">Procesos reales de alumnos de ELESFIT. Deslizá sobre cada foto para comparar el antes y el después.</p>
     </div>
     <div class="res-grid sw">
-      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/maribel-despues.webp" alt="Maribel, después de entrenar con ELESFIT" loading="lazy"><img class="bf" src="/assets/resultados/maribel-antes.webp" alt="Maribel, antes de entrenar con ELESFIT" loading="lazy"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Maribel"></div><figcaption>Maribel <span>Alumna ELESFIT</span></figcaption></figure>
-      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/rodrigo-despues.webp" alt="Rodrigo, después de entrenar con ELESFIT" loading="lazy"><img class="bf" src="/assets/resultados/rodrigo-antes.webp" alt="Rodrigo, antes de entrenar con ELESFIT" loading="lazy"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rodrigo"></div><figcaption>Rodrigo <span>Alumno ELESFIT</span></figcaption></figure>
-      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/rebeca-despues.webp" alt="Rebeca, después de entrenar con ELESFIT" loading="lazy"><img class="bf" src="/assets/resultados/rebeca-antes.webp" alt="Rebeca, antes de entrenar con ELESFIT" loading="lazy"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rebeca"></div><figcaption>Rebeca <span>Alumna ELESFIT</span></figcaption></figure>
+      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/maribel-despues.webp" alt="Maribel, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/maribel-antes.webp" alt="Maribel, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Maribel"></div><figcaption>Maribel <span>Alumna ELESFIT</span></figcaption></figure>
+      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/rodrigo-despues.webp" alt="Rodrigo, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/rodrigo-antes.webp" alt="Rodrigo, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rodrigo"></div><figcaption>Rodrigo <span>Alumno ELESFIT</span></figcaption></figure>
+      <figure class="ba rv"><div class="cmp"><img src="/assets/resultados/rebeca-despues.webp" alt="Rebeca, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/rebeca-antes.webp" alt="Rebeca, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rebeca"></div><figcaption>Rebeca <span>Alumna ELESFIT</span></figcaption></figure>
     </div>
     <figure class="fq rv">
       <div class="im"><img src="/assets/leandro-coaching.webp" alt="Leandro acompaña a una alumna durante un ejercicio en una máquina de polea" width="900" height="1192" loading="lazy" decoding="async"></div>
@@ -932,7 +935,7 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
         <span class="ic ic3d"><svg class="ef-vector ic3" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 4-7 4 7 5-5-2 13H5Z"/></svg></span>
         <h3>Élite</h3><p class="for">Para vos si querés corrección técnica y guía alimentaria.</p>
         <div class="price"><b data-plan-price>$75.000</b><span data-plan-period>ARS / mes</span></div>
-        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible<span class="fthumbs"><img src="/assets/v/food/g04.webp" alt="" loading="lazy"><img src="/assets/v/food/g07.webp" alt="" loading="lazy"><img src="/assets/v/food/g01.webp" alt="" loading="lazy"><img src="/assets/v/food/g08.webp" alt="" loading="lazy"></span></li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
+        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible<span class="fthumbs"><img src="/assets/v/food/g04.webp" alt="" loading="lazy" decoding="async"><img src="/assets/v/food/g07.webp" alt="" loading="lazy" decoding="async"><img src="/assets/v/food/g01.webp" alt="" loading="lazy" decoding="async"><img src="/assets/v/food/g08.webp" alt="" loading="lazy" decoding="async"></span></li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
         <a class="btn gh blk" data-plan-cta href="https://mpago.la/1Wg2TU6" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
         <p class="note" data-plan-note>Pago en pesos argentinos mediante Mercado Pago.</p>
         <a class="after" href="/bienvenido/?plan=elite">¿Ya pagaste? Seguí tu incorporación</a>
@@ -959,7 +962,7 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
 
 <!-- RETO -->
 <section class="split" aria-labelledby="reto-title">
-  <div class="im"><img src="/assets/leandro-recorte.webp?v=6" alt="" loading="lazy" style="object-fit:contain;object-position:center bottom;filter:grayscale(1) contrast(1.1)"></div>
+  <div class="im"><img src="/assets/leandro-recorte.webp?v=6" alt="" loading="lazy" style="object-fit:contain;object-position:center bottom;filter:grayscale(1) contrast(1.1)" decoding="async"></div>
   <div class="rd rv">
     <img class="lg" src="/assets/logo-elesfit-negro.png" alt="" aria-hidden="true" loading="lazy">
     <span class="kick" style="color:#000">¿Recién empezás?</span>
@@ -1008,7 +1011,7 @@ html{scroll-padding-top:110px}img{max-width:100%} @media(prefers-reduced-motion:
 
 <!-- 09 CIERRE -->
 <section class="final" id="contacto" aria-labelledby="contact-title"><div class="vbg" aria-hidden="true" data-h="/assets/v/vid/luz-h" data-v="/assets/v/vid/luz-v" style="--o:0.7"><video class="is-active" muted playsinline preload="none" aria-hidden="true"></video><video muted playsinline preload="none" aria-hidden="true"></video></div>
-  <div class="bg"><img src="/assets/leandro-deadlift.webp" alt="" aria-hidden="true" loading="lazy"></div>
+  <div class="bg"><img src="/assets/leandro-deadlift.webp" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
   <div class="wrap rv">
     <span class="kick"><b>09</b>Tu próximo paso</span>
     <h2 id="contact-title">Tu próximo paso.<br><em>Entrenemos juntos.</em></h2>
