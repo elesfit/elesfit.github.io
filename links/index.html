@@ -179,7 +179,7 @@ html,body{overflow-x:clip}
 </style>
 </head>
 <body>
-<div class="mq" aria-hidden="true"><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 4 de enero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 4 de enero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div></div>
+<div class="mq" aria-hidden="true"><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div></div>
 <div class="orb a"></div><div class="orb b"></div>
 <main class="wrap">
   <div class="ban"><img src="/assets/leandro-training.webp" alt="" width="1208" height="682"><span class="bt">ELESFIT</span></div>
@@ -236,7 +236,7 @@ document.getElementById("wa").href=wa("Hola Leandro, te escribo desde Instagram"
 /* Cuando tengas el link de pago del recetario, pegalo acá: */
 const RECETARIO = "";
 document.getElementById("rec").href = "/recetario/";
-const inicio=new Date("2027-01-04T00:00:00-03:00"), cierre=new Date("2027-01-03T00:00:00-03:00"), cd=document.getElementById("cd");
+const inicio=new Date("2027-02-01T00:00:00-03:00"), cierre=new Date("2027-02-01T00:00:00-03:00"), cd=document.getElementById("cd");
 function tick(){let d=inicio-Date.now();if(Date.now()>=cierre){cd.remove();document.getElementById("reto-sub").textContent="Primer grupo en marcha · anotate para el próximo";document.getElementById("reto-bd").textContent="Próximo grupo";return}
 const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);cd.innerHTML=`<span>${D}<i>días</i></span><span>${H}<i>h</i></span><span>${M}<i>min</i></span>`;}
 tick();setInterval(tick,30000);
