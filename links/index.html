@@ -237,7 +237,8 @@ document.getElementById("wa").href=wa("Hola Leandro, te escribo desde Instagram"
 const RECETARIO = "";
 document.getElementById("rec").href = "/recetario/";
 const inicio=new Date("2027-02-01T00:00:00-03:00"), cierre=new Date("2027-02-01T00:00:00-03:00"), cd=document.getElementById("cd");
-function tick(){let d=inicio-Date.now();if(Date.now()>=cierre){cd.remove();document.getElementById("reto-sub").textContent="Primer grupo en marcha · anotate para el próximo";document.getElementById("reto-bd").textContent="Próximo grupo";return}
+const preventa=new Date("2026-12-14T00:00:00-03:00"), general=new Date("2027-01-04T00:00:00-03:00");
+function tick(){const now=Date.now();let d=inicio-now;const sub=document.getElementById("reto-sub"), badge=document.getElementById("reto-bd");if(now<preventa){sub.textContent="Lista de espera · precio fundador $30.000";badge.textContent="Lista de espera";}else if(now<general){sub.textContent="Preventa exclusiva · $30.000";badge.textContent="Preventa";}else if(now<cierre){sub.textContent="Inscripción general · $39.000";badge.textContent="Inscripciones";}if(now>=cierre){cd.remove();document.getElementById("reto-sub").textContent="Primer grupo en marcha · anotate para el próximo";document.getElementById("reto-bd").textContent="Próximo grupo";return}
 const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);cd.innerHTML=`<span>${D}<i>días</i></span><span>${H}<i>h</i></span><span>${M}<i>min</i></span>`;}
 tick();setInterval(tick,30000);
 document.querySelectorAll("[data-theme-toggle]").forEach(b=>b.onclick=()=>{const r=document.documentElement,n=r.getAttribute("data-theme")==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("elesfit-theme",n)}catch(e){}});
