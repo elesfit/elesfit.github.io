@@ -151,6 +151,17 @@ p{margin:0}
 .res .fine{margin-top:36px}
 @media(min-width:900px){.res-g{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}.ba-grid{margin-top:0;grid-template-columns:1fr}.quotes2{grid-template-columns:1fr 1fr}}
 
+/* filtro */
+.fit{display:grid;gap:36px}
+.fit h3{font-size:clamp(30px,7vw,44px);margin-bottom:18px}
+.fit ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:15px}
+.fit li{position:relative;padding-left:28px;color:rgba(255,255,255,.85)}
+.fit .yes li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:7px;border-left:2px solid var(--r);border-bottom:2px solid var(--r);transform:rotate(-45deg)}
+.fit .no li{color:var(--g)}
+.fit .no li::before,.fit .no li::after{content:"";position:absolute;left:3px;top:.8em;width:13px;height:2px;background:var(--g);transform:rotate(45deg)}
+.fit .no li::after{transform:rotate(-45deg)}
+@media(min-width:900px){.fit{grid-template-columns:1fr 1fr;gap:64px}}
+
 /* planes */
 .plans-head{margin-bottom:28px}
 .plans-head .lead{margin-top:20px}
@@ -161,7 +172,7 @@ p{margin:0}
 .plans{display:grid;gap:14px}
 .pc{position:relative;background:var(--c);border:1px solid var(--line);padding:26px 22px 24px;display:flex;flex-direction:column}
 .pc.ft{border-color:var(--r);background:linear-gradient(180deg,rgba(161,48,54,.22),rgba(18,18,18,0) 46%),var(--c)}
-.pc .badge{position:absolute;top:-1px;right:-1px;background:var(--r);font:600 11px/1 Poppins,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:9px 12px}
+.pc .badge{position:absolute;top:-1px;right:-1px;background:var(--r);color:var(--w);font:600 11px/1 Poppins,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:9px 12px}
 .pc h3{font-size:38px}
 .pc .for{margin:8px 0 16px;color:rgba(255,255,255,.72);font-size:15px}
 .price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--line)}
@@ -174,6 +185,20 @@ p{margin:0}
 .pc li.plus{color:var(--w);font-weight:600}
 .pc li.plus::before{width:12px;height:2px;border:0;background:var(--r);transform:none;top:.75em;box-shadow:0 0 0 0 transparent}
 .pc li.plus::after{content:"";position:absolute;left:7px;top:calc(.75em - 5px);width:2px;height:12px;background:var(--r)}
+.pc.ft{background:var(--c)}
+.pc.ft .badge{background:transparent;border:1px solid var(--r);color:var(--r);top:14px;right:14px}
+.pc.top{background:var(--w);color:var(--k);border-color:var(--w);padding-top:30px}
+.pc.top .badge{background:var(--k);color:var(--w)}
+.pc.top .for{color:#3a3a3a}
+.pc.top .price{border-color:rgba(0,0,0,.14)}
+.pc.top .price span{color:#5a5a5a}
+.pc.top ul{color:#1a1a1a}
+.pc.top li.plus{color:var(--k)}
+.pc.top h3{font-size:46px}
+.pc.top .price b{font-size:66px}
+.pc.top .tag{display:block;font:600 12px/1 Poppins,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rd);margin-bottom:10px}
+.btn-k{background:var(--k);color:var(--w)}
+.btn-k:hover{background:#222}
 .pc .btn{margin-top:auto;letter-spacing:.06em;padding:0 18px}
 .pc .note{margin-top:12px;font-size:12px;color:var(--g);text-align:center}
 .after-all{margin-top:22px;text-align:center}
@@ -199,7 +224,7 @@ p{margin:0}
 .help{margin-top:44px;padding:26px;background:var(--c);display:grid;gap:12px}
 .help strong{font:600 22px/1.1 Oswald,sans-serif;text-transform:uppercase}
 .help span{font-size:15px;color:rgba(255,255,255,.75)}
-@media(min-width:960px){.plans{grid-template-columns:repeat(3,1fr);align-items:stretch}#plan-base{order:-1}.pk-g{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}}
+@media(min-width:960px){.plans{grid-template-columns:repeat(3,1fr);align-items:stretch}#plan-base{order:1}#plan-pro{order:2}#plan-elite{order:3;transform:translateY(-14px)}.pk-g{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}}
 
 /* reto */
 .reto{background:var(--w);color:var(--k);padding:clamp(64px,9vw,104px) 0}
@@ -207,8 +232,6 @@ p{margin:0}
 .reto h2{font-size:clamp(44px,11vw,88px)}
 .reto h2 em{color:var(--rd)}
 .reto p{margin:18px 0 28px;max-width:32em;color:#333;font-size:16px}
-.reto .btn-k{background:var(--k);color:var(--w)}
-.reto .btn-k:hover{background:#222}
 
 /* sobre mi */
 .about-im{margin:0 0 32px;aspect-ratio:1/1;overflow:hidden;background:var(--c)}
@@ -366,35 +389,48 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
   </div>
 </section>
 
+<!-- FILTRO -->
+<section class="sec" id="para-vos" aria-labelledby="para-vos-title">
+  <div class="wrap">
+    <span class="kick rv">Antes de elegir</span>
+    <h2 class="h2 rv" id="para-vos-title" style="margin-bottom:40px">¿Es <em>para vos?</em></h2>
+    <div class="fit">
+      <div class="yes rv"><h3>Sí, si…</h3><ul><li>Empezás o volvés a entrenar y querés hacerlo bien desde el inicio.</li><li>Entrenás hace tiempo pero sentís que no avanzás.</li><li>Querés un plan a tu medida, en casa o en el gimnasio.</li><li>Querés que alguien siga tu progreso y ajuste el plan.</li></ul></div>
+      <div class="no rv"><h3>No, si…</h3><ul><li>Esperás resultados garantizados en un plazo fijo.</li><li>Buscás una rutina genérica sin seguimiento.</li><li>No querés participar del proceso ni compartir la información necesaria para personalizar tu plan.</li></ul></div>
+    </div>
+  </div>
+</section>
+
 <!-- PLANES -->
 <section class="sec" id="planes" aria-labelledby="planes-title">
   <div class="wrap">
     <div class="plans-head rv" data-currency-switcher>
       <span class="kick">Planes</span>
       <h2 class="h2" id="planes-title">Elegí cuánto <em>te acompaño.</em></h2>
-      <p class="lead">Los tres son mensuales e incluyen tu rutina personalizada y la app.</p>
+      <p class="lead">Los tres son mensuales e incluyen tu rutina personalizada y la app. Élite es el acompañamiento completo.</p>
       <div class="cur" role="group" aria-label="Moneda de pago"><button type="button" data-currency-value="ars" aria-pressed="true">ARS $</button><button type="button" data-currency-value="usd" aria-pressed="false">USD</button></div>
       <p class="cur-note" data-currency-note>En pesos, cada botón abre el pago de Mercado Pago.</p>
     </div>
     <div class="plans">
+      <article class="pc top rv" id="plan-elite" data-plan-card data-plan-name="ELESFIT Élite" data-price-ars="$75.000" data-price-usd="USD 80" data-mp-url="https://mpago.la/1Wg2TU6">
+        <span class="badge">El más completo</span>
+        <h3>Élite</h3><p class="for">El acompañamiento completo: técnica corregida, guía alimentaria y ajustes cada 15 días.</p>
+        <div class="price"><b data-plan-price>$75.000</b><span data-plan-period>ARS / mes</span></div>
+        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible</li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
+        <a class="btn btn-k blk" data-plan-cta href="https://mpago.la/1Wg2TU6" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+      </article>
       <article class="pc ft rv" id="plan-pro" data-plan-card data-plan-name="ELESFIT Pro" data-price-ars="$40.000" data-price-usd="USD 45" data-mp-url="https://mpago.la/1rNzmjq">
         <span class="badge">Más elegido</span>
         <h3>Pro</h3><p class="for">Para que alguien siga tu progreso y ajuste el plan.</p>
         <div class="price"><b data-plan-price>$40.000</b><span data-plan-period>ARS / mes</span><span class="pd" data-plan-perday data-perday-ars="Menos de $1.400 por día" data-perday-usd="Menos de USD 1,50 por día">Menos de $1.400 por día</span></div>
         <ul><li class="plus">Todo lo de Base, más</li><li>Soporte directo por WhatsApp</li><li>Ajustes mensuales, control y progresión de cargas</li></ul>
-        <a class="btn btn-r blk" data-plan-cta href="https://mpago.la/1rNzmjq" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+        <a class="btn btn-o blk" data-plan-cta href="https://mpago.la/1rNzmjq" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
       </article>
       <article class="pc rv" id="plan-base" data-plan-card data-plan-name="ELESFIT Base" data-price-ars="$20.000" data-price-usd="USD 25" data-mp-url="https://mpago.la/1ynkFtq">
         <h3>Base</h3><p class="for">Si ya sabés entrenar y querés un plan a medida.</p>
         <div class="price"><b data-plan-price>$20.000</b><span data-plan-period>ARS / mes</span></div>
         <ul><li>Rutina personalizada para casa o gimnasio</li><li>App con ejercicios, series, repeticiones y descansos</li></ul>
         <a class="btn btn-o blk" data-plan-cta href="https://mpago.la/1ynkFtq" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
-      </article>
-      <article class="pc rv" id="plan-elite" data-plan-card data-plan-name="ELESFIT Élite" data-price-ars="$75.000" data-price-usd="USD 80" data-mp-url="https://mpago.la/1Wg2TU6">
-        <h3>Élite</h3><p class="for">Si querés corrección técnica y guía alimentaria.</p>
-        <div class="price"><b data-plan-price>$75.000</b><span data-plan-period>ARS / mes</span></div>
-        <ul><li class="plus">Todo lo de Pro, más</li><li>Corrección técnica por video</li><li>Guía alimentaria flexible</li><li>Ajustes quincenales y prioridad en respuestas</li></ul>
-        <a class="btn btn-o blk" data-plan-cta href="https://mpago.la/1Wg2TU6" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
       </article>
     </div>
     <p class="after-all"><a class="tlink" href="/bienvenido/">¿Ya pagaste? Seguí tu incorporación</a></p>
