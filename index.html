@@ -160,6 +160,8 @@ p{margin:0}
 .fit .no li{color:var(--g)}
 .fit .no li::before,.fit .no li::after{content:"";position:absolute;left:3px;top:.8em;width:13px;height:2px;background:var(--g);transform:rotate(45deg)}
 .fit .no li::after{transform:rotate(-45deg)}
+.fit-end{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font:600 clamp(26px,6.6vw,44px)/1.05 Oswald,sans-serif;text-transform:uppercase}
+.fit-end em{font-style:normal;color:var(--r)}
 @media(min-width:900px){.fit{grid-template-columns:1fr 1fr;gap:64px}}
 
 /* planes */
@@ -395,9 +397,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
     <span class="kick rv">Antes de elegir</span>
     <h2 class="h2 rv" id="para-vos-title" style="margin-bottom:40px">¿Es <em>para vos?</em></h2>
     <div class="fit">
-      <div class="yes rv"><h3>Sí, si…</h3><ul><li>Empezás o volvés a entrenar y querés hacerlo bien desde el inicio.</li><li>Entrenás hace tiempo pero sentís que no avanzás.</li><li>Querés un plan a tu medida, en casa o en el gimnasio.</li><li>Querés que alguien siga tu progreso y ajuste el plan.</li></ul></div>
-      <div class="no rv"><h3>No, si…</h3><ul><li>Esperás resultados garantizados en un plazo fijo.</li><li>Buscás una rutina genérica sin seguimiento.</li><li>No querés participar del proceso ni compartir la información necesaria para personalizar tu plan.</li></ul></div>
+      <div class="yes rv"><h3>Sí, si…</h3><ul><li>Querés dejar de improvisar y saber qué hacer cada día.</li><li>Entrenás hace tiempo y sentís que estás estancado.</li><li>Empezás o volvés, y querés hacerlo bien desde el día uno.</li><li>Querés a alguien que mire tu progreso y ajuste el plan.</li></ul></div>
+      <div class="no rv"><h3>No, si…</h3><ul><li>Buscás resultados garantizados en un plazo fijo.</li><li>Querés una rutina genérica y nada más.</li><li>No vas a registrar tus entrenamientos ni contarme cómo vas.</li></ul></div>
     </div>
+    <p class="fit-end rv">El plan lo armo yo. <em>El compromiso lo ponés vos.</em></p>
   </div>
 </section>
 
