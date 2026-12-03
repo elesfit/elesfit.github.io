@@ -63,6 +63,40 @@ p{margin:0}
 .tlink{font-size:14px;color:rgba(255,255,255,.75);text-decoration:underline;text-decoration-color:var(--r);text-underline-offset:5px}
 .tlink:hover{color:var(--w)}
 
+/* test de 30 segundos */
+.test{display:grid;gap:36px}
+@media(min-width:900px){.test{grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}}
+.test .lead{margin-top:18px}
+.tprog{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--g)}
+.tprog .tr{flex:1;height:3px;background:var(--line);overflow:hidden}
+.tprog .tr i{display:block;height:100%;width:33%;background:var(--r);transition:width .35s}
+.tback{background:none;border:0;padding:0;color:var(--r);font:600 13px/1 Poppins,sans-serif;cursor:pointer}
+.tq{border:0;margin:22px 0 0;padding:0;display:none;min-width:0}
+.tq.on{display:block;animation:tqin .35s ease}
+@keyframes tqin{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
+.tq legend{display:flex;align-items:baseline;gap:12px;padding:0;margin-bottom:16px;font:600 clamp(22px,5vw,30px)/1.1 Oswald,sans-serif;text-transform:uppercase}
+.tq legend span{font-family:Teko,sans-serif;font-size:1.2em;color:var(--r)}
+.opts{display:grid;gap:10px}
+.opts button{min-height:56px;padding:14px 20px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--c);color:var(--w);font:500 15px/1.3 Poppins,sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
+.opts button:hover{border-color:rgba(255,255,255,.4)}
+.opts button[aria-pressed="true"]{border-color:var(--r);background:rgba(230,69,77,.14)}
+.tside{border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,#1c0b0c,var(--c) 60%);padding:clamp(24px,4vw,36px);min-height:300px;display:flex;flex-direction:column;justify-content:center}
+@media(min-width:900px){.tside{position:sticky;top:96px}}
+.tempty{text-align:center;display:grid;justify-items:center;gap:8px}
+.tempty[hidden],.tres[hidden]{display:none}
+.tempty .qm{font:700 110px/.9 Oswald,sans-serif;color:transparent;-webkit-text-stroke:1.5px var(--r)}
+.tempty strong{font:600 22px/1.1 Oswald,sans-serif;text-transform:uppercase}
+.tempty span{font-size:13px;color:var(--g)}
+.tres small{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--r)}
+.tres .nm{font:700 clamp(56px,12vw,80px)/1 Oswald,sans-serif;text-transform:uppercase;margin:8px 0 12px}
+.tres p{color:rgba(255,255,255,.8);font-size:15px}
+.tres .pr{display:flex;align-items:baseline;gap:10px;margin:18px 0 22px}
+.tres .pr b{font:600 40px/1 Oswald,sans-serif}
+.tres .pr span{font-size:13px;color:var(--g)}
+.tres .acts{display:grid;gap:10px}
+.tres .acts .tlink{text-align:center;margin-top:6px}
+@media(max-width:899px){.tside:has(.tempty:not([hidden])){display:none}}
+
 /* header */
 .hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 .hd.solid{background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
@@ -122,11 +156,11 @@ p{margin:0}
 .res-head{margin-bottom:44px}
 .res-head .lead{margin-top:20px}
 .ba-main{margin-bottom:12px}
-.cmp{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--c);--p:50%;user-select:none;touch-action:pan-y}
-.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp{position:relative;aspect-ratio:2/3;overflow:hidden;background:var(--c);--p:50%;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .cmp .bf{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
 .cmp .hl{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:var(--w);pointer-events:none}
-.cmp .hl::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--w) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/22px no-repeat}
+.cmp .hl::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--r) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E") center/22px no-repeat}
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 .cmp .lb{position:absolute;bottom:14px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:7px 10px;background:rgba(0,0,0,.7)}
 .cmp .lb.l{left:14px}.cmp .lb.a{right:14px;background:var(--r)}
@@ -149,7 +183,8 @@ p{margin:0}
 .quotes2 figcaption b{color:var(--w)}
 .fine{font-size:13px;color:var(--g)}
 .res .fine{margin-top:36px}
-@media(min-width:900px){.res-g{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}.ba-grid{margin-top:0;grid-template-columns:1fr}.quotes2{grid-template-columns:1fr 1fr}}
+.res-g{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 6px;scrollbar-width:none}.res-g::-webkit-scrollbar{display:none}.res-g>figure{flex:0 0 78%;scroll-snap-align:center;min-width:0}
+@media(min-width:900px){.res-g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;overflow:visible;margin:0;padding:0}.res-g>figure{flex:none}.quotes2{grid-template-columns:1fr 1fr}}
 
 /* filtro */
 .fit{display:grid;gap:36px}
@@ -306,7 +341,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
       <details class="mm">
         <summary aria-label="Abrir menú"><span></span></summary>
         <nav class="mm-panel" aria-label="Menú">
-          <a href="#metodo">Cómo trabajo</a><a href="#resultados">Resultados</a><a href="#planes">Planes</a><a href="#sobre-mi">Quién soy</a><a href="#preguntas">Preguntas</a>
+          <a href="#metodo">Cómo trabajo</a><a href="#resultados">Resultados</a><a href="#test">¿Qué plan me conviene?</a><a href="#planes">Planes</a><a href="#sobre-mi">Quién soy</a><a href="#preguntas">Preguntas</a>
           <small>Más de ELESFIT</small>
           <a class="sm" href="/Reto90/">Reto ELESFIT 90</a><a class="sm" href="/recetario/">Recetario</a><a class="sm" href="/links/">Todos los accesos</a>
           <small>Alumnos</small>
@@ -367,17 +402,21 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
     <div class="res-head rv">
       <span class="kick">Resultados</span>
       <h2 class="h2" id="resultados-title">Procesos <em>reales.</em></h2>
-      <p class="lead">Alumnos de ELESFIT. Deslizá la foto para comparar.</p>
+      <p class="lead">Alumnos de ELESFIT. Mové la línea de cada foto para comparar el antes y el después.</p>
     </div>
     <div class="res-g">
-      <figure class="ba-main rv" style="margin:0">
+      <figure class="rv" style="margin:0">
         <div class="cmp" data-cmp><img src="/assets/resultados/maribel-despues.webp" alt="Maribel, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/maribel-antes.webp" alt="Maribel, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Maribel"></div>
         <figcaption class="ba-cap">Maribel <span>Alumna ELESFIT</span></figcaption>
       </figure>
-      <div class="ba-grid">
-        <figure class="rv" style="margin:0"><div class="duo"><img src="/assets/resultados/rodrigo-antes.webp" alt="Rodrigo, antes" loading="lazy" decoding="async"><img src="/assets/resultados/rodrigo-despues.webp" alt="Rodrigo, después" loading="lazy" decoding="async"><span class="lb l">Antes</span><span class="lb a">Después</span></div><figcaption class="ba-cap">Rodrigo <span>Alumno ELESFIT</span></figcaption></figure>
-        <figure class="rv" style="margin:0"><div class="duo"><img src="/assets/resultados/rebeca-antes.webp" alt="Rebeca, antes" loading="lazy" decoding="async"><img src="/assets/resultados/rebeca-despues.webp" alt="Rebeca, después" loading="lazy" decoding="async"><span class="lb l">Antes</span><span class="lb a">Después</span></div><figcaption class="ba-cap">Rebeca <span>Alumna ELESFIT</span></figcaption></figure>
-      </div>
+      <figure class="rv" style="margin:0">
+        <div class="cmp" data-cmp><img src="/assets/resultados/rodrigo-despues.webp" alt="Rodrigo, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/rodrigo-antes.webp" alt="Rodrigo, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rodrigo"></div>
+        <figcaption class="ba-cap">Rodrigo <span>Alumno ELESFIT</span></figcaption>
+      </figure>
+      <figure class="rv" style="margin:0">
+        <div class="cmp" data-cmp><img src="/assets/resultados/rebeca-despues.webp" alt="Rebeca, después de entrenar con ELESFIT" loading="lazy" decoding="async"><img class="bf" src="/assets/resultados/rebeca-antes.webp" alt="Rebeca, antes de entrenar con ELESFIT" loading="lazy" decoding="async"><div class="hl"></div><span class="lb l">Antes</span><span class="lb a">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de Rebeca"></div>
+        <figcaption class="ba-cap">Rebeca <span>Alumna ELESFIT</span></figcaption>
+      </figure>
     </div>
     <figure class="quote rv">
       <blockquote>“Voy viendo grandes cambios <em>que antes pensé que no iba a lograr.</em>”</blockquote>
@@ -404,6 +443,37 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
   </div>
 </section>
 
+<!-- TEST -->
+<section class="sec" id="test" aria-labelledby="test-title">
+  <div class="wrap test">
+    <div class="rv">
+      <span class="kick">Test de 30 segundos</span>
+      <h2 class="h2" id="test-title">¿Qué plan <em>te conviene?</em></h2>
+      <p class="lead">Respondé tres preguntas y te digo cuál es el plan para vos.</p>
+      <div data-plan-test>
+        <div class="tprog"><span data-step-lbl>Pregunta 1 de 3</span><div class="tr"><i data-step-bar></i></div><button type="button" class="tback" data-step-back hidden>‹ Volver</button></div>
+        <fieldset class="tq on"><legend><span>01</span>¿Cuánta experiencia tenés entrenando?</legend><div class="opts"><button type="button" data-q="q1" data-value="nuevo" aria-pressed="false">Estoy empezando o volviendo</button><button type="button" data-q="q1" data-value="exp" aria-pressed="false">Entreno hace tiempo</button></div></fieldset>
+        <fieldset class="tq"><legend><span>02</span>¿Cuánto acompañamiento querés?</legend><div class="opts"><button type="button" data-q="q2" data-value="solo" aria-pressed="false">Me organizo solo</button><button type="button" data-q="q2" data-value="soporte" aria-pressed="false">Quiero soporte y ajustes</button><button type="button" data-q="q2" data-value="todo" aria-pressed="false">Quiero corrección técnica</button></div></fieldset>
+        <fieldset class="tq"><legend><span>03</span>¿Querés guía alimentaria?</legend><div class="opts"><button type="button" data-q="q3" data-value="no" aria-pressed="false">No, por ahora</button><button type="button" data-q="q3" data-value="si" aria-pressed="false">Sí, quiero orientación</button></div></fieldset>
+      </div>
+    </div>
+    <div class="tside rv" aria-live="polite">
+      <div class="tempty" data-test-empty><span class="qm" aria-hidden="true">?</span><strong>Tu plan aparece acá</strong><span><b data-test-count>0</b> de 3 respuestas</span></div>
+      <div class="tres" data-test-result hidden>
+        <small>Tu plan recomendado</small>
+        <div class="nm" data-result-name>Pro</div>
+        <p data-result-why></p>
+        <div class="pr"><b data-result-price></b><span data-result-period>ARS / mes</span></div>
+        <div class="acts">
+          <a class="btn btn-r blk" data-result-cta href="#planes" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <a class="btn btn-o blk" data-result-wa href="#" target="_blank" rel="noopener">Consultar antes</a>
+          <a class="tlink" href="#planes">Ver los tres planes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PLANES -->
 <section class="sec" id="planes" aria-labelledby="planes-title">
   <div class="wrap">
@@ -413,6 +483,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
       <p class="lead">Los tres son mensuales e incluyen tu rutina personalizada y la app. Élite es el acompañamiento completo.</p>
       <div class="cur" role="group" aria-label="Moneda de pago"><button type="button" data-currency-value="ars" aria-pressed="true">ARS $</button><button type="button" data-currency-value="usd" aria-pressed="false">USD</button></div>
       <p class="cur-note" data-currency-note>En pesos, cada botón abre el pago de Mercado Pago.</p>
+      <p class="cur-note"><a class="tlink" href="#test">¿No sabés cuál elegir? Hacé el test de 30 segundos</a></p>
     </div>
     <div class="plans">
       <article class="pc top rv" id="plan-elite" data-plan-card data-plan-name="ELESFIT Élite" data-price-ars="$75.000" data-price-usd="USD 80" data-mp-url="https://mpago.la/1Wg2TU6">
@@ -582,6 +653,40 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(110px + env(safe-are
       note.textContent = usd ? 'En dólares, cada botón abre WhatsApp para coordinar el pago.' : 'En pesos, cada botón abre el pago de Mercado Pago.';
     };
     btns.forEach(b => b.addEventListener('click', () => set(b.dataset.currencyValue)));
+  }
+
+  // Test: ¿qué plan te conviene?
+  const test = $('[data-plan-test]');
+  if (test) {
+    const ans = { q1: null, q2: null, q3: null }, steps = [...test.querySelectorAll('.tq')];
+    const empty = $('[data-test-empty]'), res = $('[data-test-result]'), count = $('[data-test-count]');
+    const lbl = $('[data-step-lbl]'), bar = $('[data-step-bar]'), back = $('[data-step-back]');
+    let cur = 0;
+    const reasons = { base: 'Tenés experiencia y te organizás solo: necesitás un plan a medida y la app para seguirlo.', pro: 'Querés que alguien siga tu progreso, responda tus dudas y ajuste el plan cada mes.', elite: 'Buscás el acompañamiento más completo: corrección técnica por video, guía alimentaria y ajustes cada 15 días.' };
+    const rec = () => { if (!ans.q1 || !ans.q2 || !ans.q3) return null; if (ans.q3 === 'si' || ans.q2 === 'todo') return 'elite'; if (ans.q2 === 'soporte' || ans.q1 === 'nuevo') return 'pro'; return 'base'; };
+    const show = i => { cur = i; steps.forEach((st, k) => st.classList.toggle('on', k === i)); lbl.textContent = `Pregunta ${i + 1} de ${steps.length}`; bar.style.width = `${((i + 1) / steps.length) * 100}%`; back.hidden = i === 0; };
+    const render = () => {
+      count.textContent = String(Object.values(ans).filter(Boolean).length);
+      const key = rec(); if (!key) { res.hidden = true; empty.hidden = false; return; }
+      const card = $(`#plan-${key}`), name = card.dataset.planName, cta = card.querySelector('[data-plan-cta]');
+      $('[data-result-name]').textContent = name.replace('ELESFIT ', '');
+      $('[data-result-why]').textContent = reasons[key];
+      $('[data-result-price]').textContent = card.querySelector('[data-plan-price]').textContent;
+      $('[data-result-period]').textContent = card.querySelector('[data-plan-period]').textContent;
+      const rc = $('[data-result-cta]'); rc.href = cta.href; rc.textContent = cta.textContent;
+      $('[data-result-wa]').href = waLink(`Hola Lean, hice el test de la web y me recomendó el plan ${name}. Quiero consultarte.`);
+      const was = res.hidden; empty.hidden = true; res.hidden = false;
+      if (was && innerWidth < 900 && !matchMedia('(prefers-reduced-motion: reduce)').matches) res.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    test.querySelectorAll('[data-q]').forEach(b => b.addEventListener('click', () => {
+      ans[b.dataset.q] = b.dataset.value;
+      test.querySelectorAll(`[data-q="${b.dataset.q}"]`).forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+      if (cur < steps.length - 1) setTimeout(() => show(cur + 1), 180);
+      render();
+    }));
+    back.addEventListener('click', () => show(Math.max(0, cur - 1)));
+    $$('[data-currency-value]').forEach(b => b.addEventListener('click', () => setTimeout(render, 0)));
+    show(0); render();
   }
 
   // Video: pausar fuera de pantalla y respetar movimiento reducido
