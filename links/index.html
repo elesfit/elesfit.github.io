@@ -221,16 +221,29 @@ html{scroll-padding-top:110px}img{max-width:100%}#reto.lk.hot .tx{min-width:0}#r
 /* Final responsive safeguards */
 @media(max-width:480px){.wrap{min-width:0}.btn{max-width:100%;white-space:normal;overflow-wrap:break-word}.head>*{min-width:0}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.vbg{display:none!important}}
+
+/* conversión: botón del reto, rótulo de la cuenta, temas de WhatsApp, precio */
+.rcta{display:flex;align-items:center;justify-content:center;gap:8px;margin:-4px 0 4px;min-height:48px;border-radius:12px;background:#fff;color:#111;font:600 15px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;box-shadow:0 12px 30px -16px rgba(230,69,77,.7)}
+.rcta svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4}
+.rcta:active{transform:scale(.98)}
+html[data-theme="light"] .rcta{background:#111;color:#fff}
+.cdl{display:block;margin-top:8px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
+.cdl+.cd{margin-top:4px}
+.wat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-4px 0 4px;font-size:12px;color:var(--soft)}
+.wat span{margin-right:2px}
+.wat a{border:1px solid var(--ln);border-radius:999px;padding:8px 13px;color:var(--fg);font-weight:500;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.wat a:hover{border-color:var(--r)}
+.pz{color:var(--fg);font-weight:600}
 </style>
 </head>
 <body>
-<div class="mq" aria-hidden="true"><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Asesorías online <i>✦</i> Casa o gimnasio <i>✦</i> Cupos limitados <i>✦</i></div></div>
+<div class="mq" aria-hidden="true"><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i></div><div>Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i> Reto ELESFIT 90 <i>✦</i> Primer grupo: 1 de febrero <i>✦</i></div></div>
 <div class="orb a"></div><div class="orb b"></div>
 <main class="wrap">
   <div class="ban"><img src="/assets/leandro-training.webp" alt="" width="1208" height="682"><span class="bt">ELESFIT</span></div>
   <button class="thm" data-theme-toggle aria-label="Cambiar a vista clara u oscura"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></button>
   <header class="pro">
-    <div class="av"><img src="/assets/leandro-avatar.webp?v=3" alt="Leandro Espinosa" width="320" height="320"></div><span class="ok" aria-label="Cuenta oficial"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+    <div class="av"><img src="/assets/leandro-avatar.webp?v=3" alt="Leandro Espinosa" width="320" height="320"></div>
     <h1>Leandro <em>Espinosa</em></h1>
     <p class="hd">Entrenador personal · Instructor de musculación</p>
     <p class="tagl">Entrenamiento con seguimiento real:<br><em>medimos, ajustamos y progresás.</em></p>
@@ -242,12 +255,18 @@ html{scroll-padding-top:110px}img{max-width:100%}#reto.lk.hot .tx{min-width:0}#r
       <span class="bd shine" id="reto-bd">Nuevo</span>
       <img class="cut" src="/assets/leandro-recorte.webp?v=6" alt="" loading="lazy">
       <span class="ic ic3d"><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"/></svg></span>
-      <span class="tx"><b>Reto ELESFIT <em>90</em></b><span class="reto-promise">90 días · Casa o gimnasio</span><span class="reto-capacity">Primera edición · Cupos limitados</span><small id="reto-sub">90 días con un plan claro · desde $30.000</small><span class="cd" id="cd" aria-label="Cuenta regresiva"></span></span>
+      <span class="tx"><b>Reto ELESFIT <em>90</em></b><span class="reto-promise">90 días · Casa o gimnasio</span><span class="reto-capacity">Primera edición · Cupos limitados</span><small id="reto-sub">90 días con un plan claro · desde $30.000</small><span class="cdl" id="cdl"></span><span class="cd" id="cd" aria-label="Cuenta regresiva"></span></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
-    <a class="lk ph" href="/"><span class="bgp"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy" decoding="async"></span>
+    <a class="rcta" id="reto-cta" href="/Reto90/" target="_blank" rel="noopener"><span id="reto-cta-l">Anotarme en la lista de espera</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a class="lk ph" href="/#planes"><span class="bgp"><img src="/assets/leandro-coaching.webp" alt="" loading="lazy" decoding="async"></span>
       <span class="ic ic3d"><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span>
-      <span class="tx"><b>Asesorías online</b><small>Plan a tu medida, app y seguimiento · Base, Pro y Élite</small></span>
+      <span class="tx"><b>Asesorías online</b><small>Plan a tu medida, app y seguimiento · <strong class="pz">Pro $40.000/mes</strong> · también Base y Élite</small></span>
+      <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a class="lk" href="/#test">
+      <span class="ic ic3d"><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01"/></svg></span>
+      <span class="tx"><b>¿Qué plan me conviene?</b><small>Test de 30 segundos</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
     <a class="lk res" href="/#resultados">
@@ -256,18 +275,14 @@ html{scroll-padding-top:110px}img{max-width:100%}#reto.lk.hot .tx{min-width:0}#r
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
       <span class="ba"><span><img src="/assets/resultados/maribel-antes.webp" alt="" loading="lazy" decoding="async"><img src="/assets/resultados/maribel-despues.webp" alt="" loading="lazy" decoding="async"></span><span><img src="/assets/resultados/rodrigo-antes.webp" alt="" loading="lazy" decoding="async"><img src="/assets/resultados/rodrigo-despues.webp" alt="" loading="lazy" decoding="async"></span><span><img src="/assets/resultados/rebeca-antes.webp" alt="" loading="lazy" decoding="async"><img src="/assets/resultados/rebeca-despues.webp" alt="" loading="lazy" decoding="async"></span></span>
     </a>
-    <a class="lk" href="/#test">
-      <span class="ic ic3d"><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01"/></svg></span>
-      <span class="tx"><b>¿Qué plan me conviene?</b><small>Test de 30 segundos</small></span>
-      <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-    </a>
     <a class="lk ph" id="wa" href="#" target="_blank" rel="noopener"><span class="bgp"><img src="/assets/leandro-with-bar.webp" alt="" loading="lazy" style="object-position:70% center" decoding="async"></span>
       <span class="ic ic3d"><svg class="ef-vector " viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg></span>
       <span class="tx"><b>Escribime por WhatsApp</b><small>Consultame lo que necesites, sin compromiso</small></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
+    <div class="wat" aria-label="Elegí sobre qué querés escribirme"><span>¿Sobre qué?</span><a data-wa="Hola Leandro, te escribo desde Instagram por el Reto ELESFIT 90" href="#" target="_blank" rel="noopener">Reto 90</a><a data-wa="Hola Leandro, te escribo desde Instagram por las asesorías online" href="#" target="_blank" rel="noopener">Asesoría</a><a data-wa="Hola Leandro, te escribo desde Instagram por el Recetario ELESFIT" href="#" target="_blank" rel="noopener">Recetario</a></div>
     <a class="lk" id="rec" href="/recetario/">
-      <span class="ic ic3d book-icon" aria-hidden="true"><img class="book-cover-icon" src="https://d8j0ntlcm91z4.cloudfront.net/user_3MbVkDx4dmiRUsmrEkYGOR2pasD/hf_20261130_080551_dd9d8399-7a2d-4579-8578-dfaff2279139.png" alt="Portada del Recetario ELESFIT: Comé rico sin complicarte" width="989" height="1400" loading="lazy" decoding="async"></span>
+      <span class="ic ic3d book-icon" aria-hidden="true"><img class="book-cover-icon" src="/assets/recetario-portada-160.webp" alt="Portada del Recetario ELESFIT: Comé rico sin complicarte" width="160" height="214" loading="lazy" decoding="async"></span>
       <span class="tx"><b>Recetario ELESFIT</b><small>80 recetas con fotos · 4 menús semanales · PDF de 94 páginas · $8.500</small></span><span class="fpics"><img src="/assets/v/food/r26.webp" alt="" loading="lazy" decoding="async"><img src="/assets/v/food/r09.webp" alt="" loading="lazy" decoding="async"></span>
       <svg class="ar" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
     </a>
@@ -283,8 +298,22 @@ const RECETARIO = "";
 document.getElementById("rec").href = "/recetario/";
 const inicio=new Date("2027-02-01T00:00:00-03:00"), cierre=new Date("2027-02-01T00:00:00-03:00"), cd=document.getElementById("cd");
 const preventa=new Date("2027-01-05T00:00:00-03:00"), general=new Date("2027-01-19T00:00:00-03:00");
-function tick(){const now=Date.now();let d=inicio-now;const sub=document.getElementById("reto-sub"), badge=document.getElementById("reto-bd");if(now<preventa){sub.textContent="Lista de espera · precio fundador $30.000";badge.textContent="Lista de espera";}else if(now<general){sub.textContent="Preventa exclusiva · $30.000";badge.textContent="Preventa";}else if(now<cierre){sub.textContent="Inscripción general · $39.000";badge.textContent="Inscripciones";}if(now>=cierre){cd.remove();document.getElementById("reto-sub").textContent="Primer grupo en marcha · anotate para el próximo";document.getElementById("reto-bd").textContent="Próximo grupo";return}
-const D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);cd.innerHTML=`<span>${D}<i>días</i></span><span>${H}<i>h</i></span><span>${M}<i>min</i></span>`;}
+/* Fases y destinos: los mismos que usa la landing del reto (Reto90/index.html, CONFIG y T) */
+const linkPago="https://mpago.la/19NUPBo";
+function fase(t){return t<preventa?"lista":t<general?"preventa":t<cierre?"abierto":"cerrado"}
+const F={
+ lista:{bd:"Lista de espera",sub:"Lista de espera · precio fundador $30.000 solo en preventa",cdl:"La preventa abre en",hasta:preventa,cta:["Anotarme en la lista de espera",wa("Hola Leandro, quiero anotarme en la lista de espera del Reto ELESFIT 90")]},
+ preventa:{bd:"Preventa",sub:"Preventa exclusiva · precio fundador $30.000",cdl:"El precio fundador termina en",hasta:general,cta:["Consultar preventa exclusiva",wa("Hola Leandro, quiero consultar la preventa del Reto ELESFIT 90")]},
+ abierto:{bd:"Inscripciones",sub:"Inscripción general · $39.000",cdl:"La inscripción cierra en",hasta:cierre,cta:["Quiero entrar al reto",linkPago]},
+ cerrado:{bd:"Próximo grupo",sub:"Primer grupo en marcha · anotate para el próximo",cdl:"",hasta:null,cta:["Anotarme para el próximo grupo",wa("Hola Leandro, quiero anotarme para el próximo grupo del Reto ELESFIT 90")]}
+};
+function tick(){const now=Date.now(),f=F[fase(now)];
+ document.getElementById("reto-bd").textContent=f.bd;document.getElementById("reto-sub").textContent=f.sub;
+ const c=document.getElementById("reto-cta");c.href=f.cta[1];document.getElementById("reto-cta-l").textContent=f.cta[0];
+ const l=document.getElementById("cdl");if(!f.hasta){cd.innerHTML="";l.textContent="";return}
+ l.textContent=f.cdl;const d=f.hasta-now,D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);
+ cd.innerHTML=`<span>${D}<i>días</i></span><span>${H}<i>h</i></span><span>${M}<i>min</i></span>`}
+document.querySelectorAll("[data-wa]").forEach(a=>a.href=wa(a.dataset.wa));
 tick();setInterval(tick,30000);
 document.querySelectorAll("[data-theme-toggle]").forEach(b=>b.onclick=()=>{const r=document.documentElement,n=r.getAttribute("data-theme")==="light"?"dark":"light";r.setAttribute("data-theme",n);try{localStorage.setItem("elesfit-theme",n)}catch(e){}});
 </script>
